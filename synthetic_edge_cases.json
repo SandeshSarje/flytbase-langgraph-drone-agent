@@ -1,0 +1,176 @@
+[
+  {
+    "frame_id": 0,
+    "time": "2026-12-28T08:10:00",
+    "zone": "Main Gate",
+    "altitude_m": 18.0,
+    "objects": {
+      "Car": 1
+    },
+    "description": "Silver sedan entering Main Gate.",
+    "vehicle_sig": "silver_sedan"
+  },
+  {
+    "frame_id": 1,
+    "time": "2026-12-28T08:12:10",
+    "zone": "Garage",
+    "altitude_m": 16.5,
+    "objects": {
+      "Truck": 1
+    },
+    "description": "Blue Ford F150 parked near Garage bay 2.",
+    "vehicle_sig": "blue_ford_f150"
+  },
+  {
+    "frame_id": 2,
+    "time": "2026-12-28T09:00:00",
+    "zone": "Service Road",
+    "altitude_m": 22.0,
+    "objects": {
+      "Van": 1
+    },
+    "description": "White delivery van passing Service Road.",
+    "vehicle_sig": "white_van"
+  },
+  {
+    "frame_id": 3,
+    "time": "2026-12-28T11:30:00",
+    "zone": "Garage",
+    "altitude_m": 15.0,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Maintenance worker walking beside Garage door.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 4,
+    "time": "2026-12-28T12:00:05",
+    "zone": "Garage",
+    "altitude_m": 17.2,
+    "objects": {
+      "Truck": 1
+    },
+    "description": "Blue Ford F150 spotted at Garage again.",
+    "vehicle_sig": "blue_ford_f150"
+  },
+  {
+    "frame_id": 5,
+    "time": "2026-12-28T14:20:00",
+    "zone": "Restricted Zone",
+    "altitude_m": 14.0,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Unidentified person inside Restricted Zone fence line.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 6,
+    "time": "2026-12-28T14:20:15",
+    "zone": "Restricted Zone",
+    "altitude_m": 14.1,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Person still moving inside Restricted Zone.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 7,
+    "time": "2026-12-28T18:05:00",
+    "zone": "Main Gate",
+    "altitude_m": 20.0,
+    "objects": {
+      "Car": 2
+    },
+    "description": "Two commuter cars exiting Main Gate.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 8,
+    "time": "2026-12-28T23:59:50",
+    "zone": "Main Gate",
+    "altitude_m": 15.2,
+    "objects": {},
+    "description": "Clear view of Main Gate under floodlight.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 9,
+    "time": "2026-12-29T00:00:30",
+    "zone": "Main Gate",
+    "altitude_m": 15.0,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Person standing near Main Gate keypad.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 10,
+    "time": "2026-12-29T00:00:45",
+    "zone": "Main Gate",
+    "altitude_m": 15.1,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Person pacing slowly along Main Gate.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 11,
+    "time": "2026-12-29T00:01:05",
+    "zone": "Main Gate",
+    "altitude_m": 15.0,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Person loitering near Main Gate entrance.",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 12,
+    "time": "2026-12-29T00:01:20",
+    "zone": "Main Gate",
+    "altitude_m": 15.0,
+    "objects": {
+      "Human": 1
+    },
+    "description": "Person still near Main Gate (should be cooldown-suppressed).",
+    "vehicle_sig": null
+  },
+  {
+    "frame_id": 13,
+    "time": "2026-12-29T01:15:00",
+    "zone": "Garage",
+    "altitude_m": 16.0,
+    "objects": {
+      "Truck": 1
+    },
+    "description": "Unscheduled dark truck approaching Garage after hours.",
+    "vehicle_sig": "dark_truck_01"
+  },
+  {
+    "frame_id": 14,
+    "time": "2026-12-29T01:15:30",
+    "zone": "Garage",
+    "altitude_m": 28.5,
+    "objects": {
+      "Truck": 1
+    },
+    "description": "Drone climbing for wide view over Garage.",
+    "vehicle_sig": "dark_truck_01"
+  },
+  {
+    "frame_id": 15,
+    "time": "2026-12-29T01:15:40",
+    "zone": "Garage",
+    "altitude_m": 14.0,
+    "objects": {
+      "Truck": 1
+    },
+    "description": "Drone sudden altitude drop while tracking Garage truck.",
+    "vehicle_sig": "dark_truck_01"
+  }
+]

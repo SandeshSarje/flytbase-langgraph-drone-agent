@@ -1,0 +1,9930 @@
+[
+  {
+    "frame_id": 0,
+    "image_name": "frame_20190906150731_x_0000093.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098302187994,
+    "longitude": 10.188422330120233,
+    "altitude_m": 7.15,
+    "linear_vel": [
+      -0.0509,
+      0.1176,
+      -0.0514
+    ],
+    "attitude_rad": [
+      0.0998,
+      -0.0353,
+      3.117
+    ],
+    "object_counts": {
+      "Car": 2,
+      "Human": 3
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 0,
+        "left": 455,
+        "height": 32,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 99,
+        "left": 0,
+        "height": 73,
+        "width": 86
+      },
+      {
+        "class": "Human",
+        "top": 37,
+        "left": 1635,
+        "height": 46,
+        "width": 41
+      },
+      {
+        "class": "Human",
+        "top": 26,
+        "left": 1881,
+        "height": 63,
+        "width": 34
+      },
+      {
+        "class": "Human",
+        "top": 30,
+        "left": 1747,
+        "height": 45,
+        "width": 35
+      }
+    ]
+  },
+  {
+    "frame_id": 1,
+    "image_name": "frame_20190906150731_x_0000098.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709809085508,
+    "longitude": 10.188424724013474,
+    "altitude_m": 6.89,
+    "linear_vel": [
+      0.0677,
+      -0.0617,
+      0.113
+    ],
+    "attitude_rad": [
+      0.1434,
+      -0.0148,
+      3.1283
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 1
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 8,
+        "left": 1878,
+        "height": 62,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 41,
+        "left": 111,
+        "height": 79,
+        "width": 195
+      }
+    ]
+  },
+  {
+    "frame_id": 2,
+    "image_name": "frame_20190906150731_x_0000103.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098877421565,
+    "longitude": 10.188425279048086,
+    "altitude_m": 6.65,
+    "linear_vel": [
+      -0.0132,
+      -0.1105,
+      -0.0068
+    ],
+    "attitude_rad": [
+      0.1185,
+      -0.0463,
+      3.1355
+    ],
+    "object_counts": {
+      "Car": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 27,
+        "left": 344,
+        "height": 63,
+        "width": 122
+      }
+    ]
+  },
+  {
+    "frame_id": 3,
+    "image_name": "frame_20190906150731_x_0000108.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709906233912,
+    "longitude": 10.188424755038913,
+    "altitude_m": 6.53,
+    "linear_vel": [
+      -0.0073,
+      -0.0779,
+      -0.1142
+    ],
+    "attitude_rad": [
+      0.1104,
+      -0.041,
+      3.1329
+    ],
+    "object_counts": {
+      "Car": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 17,
+        "left": 470,
+        "height": 71,
+        "width": 133
+      },
+      {
+        "class": "Car",
+        "top": 72,
+        "left": 0,
+        "height": 74,
+        "width": 97
+      }
+    ]
+  },
+  {
+    "frame_id": 4,
+    "image_name": "frame_20190906150731_x_0000114.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709918194676,
+    "longitude": 10.188423877456932,
+    "altitude_m": 6.63,
+    "linear_vel": [
+      -0.0096,
+      -0.102,
+      -0.041
+    ],
+    "attitude_rad": [
+      0.0743,
+      -0.0743,
+      3.132
+    ],
+    "object_counts": {
+      "Car": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 70,
+        "left": 264,
+        "height": 36,
+        "width": 211
+      },
+      {
+        "class": "Car",
+        "top": 0,
+        "left": 530,
+        "height": 58,
+        "width": 107
+      }
+    ]
+  },
+  {
+    "frame_id": 5,
+    "image_name": "frame_20190906150731_x_0000119.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709893808139,
+    "longitude": 10.188423785287883,
+    "altitude_m": 6.69,
+    "linear_vel": [
+      -0.0966,
+      0.0543,
+      -0.0709
+    ],
+    "attitude_rad": [
+      0.1159,
+      -0.0193,
+      3.1263
+    ],
+    "object_counts": {
+      "Bicycle": 1,
+      "Car": 2
+    },
+    "bboxes": [
+      {
+        "class": "Bicycle",
+        "top": 77,
+        "left": 197,
+        "height": 80,
+        "width": 93
+      },
+      {
+        "class": "Car",
+        "top": 17,
+        "left": 523,
+        "height": 23,
+        "width": 88
+      },
+      {
+        "class": "Car",
+        "top": 38,
+        "left": 617,
+        "height": 73,
+        "width": 135
+      }
+    ]
+  },
+  {
+    "frame_id": 6,
+    "image_name": "frame_20190906150731_x_0000125.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709849695446,
+    "longitude": 10.188424735146857,
+    "altitude_m": 6.77,
+    "linear_vel": [
+      0.0356,
+      -0.071,
+      0.1165
+    ],
+    "attitude_rad": [
+      0.152,
+      -0.0571,
+      3.1241
+    ],
+    "object_counts": {
+      "Bicycle": 1,
+      "Human": 1,
+      "Car": 2
+    },
+    "bboxes": [
+      {
+        "class": "Bicycle",
+        "top": 38,
+        "left": 496,
+        "height": 109,
+        "width": 119
+      },
+      {
+        "class": "Human",
+        "top": 25,
+        "left": 451,
+        "height": 146,
+        "width": 181
+      },
+      {
+        "class": "Car",
+        "top": 38,
+        "left": 18,
+        "height": 116,
+        "width": 238
+      },
+      {
+        "class": "Car",
+        "top": 15,
+        "left": 906,
+        "height": 86,
+        "width": 145
+      }
+    ]
+  },
+  {
+    "frame_id": 7,
+    "image_name": "frame_20190906150731_x_0000130.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709877550904,
+    "longitude": 10.188424653851571,
+    "altitude_m": 6.67,
+    "linear_vel": [
+      -0.0283,
+      -0.0728,
+      0.0868
+    ],
+    "attitude_rad": [
+      0.1359,
+      -0.0532,
+      3.1267
+    ],
+    "object_counts": {
+      "Bicycle": 1,
+      "Human": 1,
+      "Car": 2,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Bicycle",
+        "top": 229,
+        "left": 731,
+        "height": 66,
+        "width": 101
+      },
+      {
+        "class": "Human",
+        "top": 206,
+        "left": 735,
+        "height": 85,
+        "width": 101
+      },
+      {
+        "class": "Car",
+        "top": 132,
+        "left": 371,
+        "height": 74,
+        "width": 116
+      },
+      {
+        "class": "Car",
+        "top": 182,
+        "left": 1114,
+        "height": 82,
+        "width": 209
+      },
+      {
+        "class": "Van",
+        "top": 216,
+        "left": 305,
+        "height": 74,
+        "width": 209
+      }
+    ]
+  },
+  {
+    "frame_id": 8,
+    "image_name": "frame_20190906150731_x_0000135.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070987913097,
+    "longitude": 10.18842408481542,
+    "altitude_m": 7.16,
+    "linear_vel": [
+      -0.0825,
+      -0.1635,
+      -1.8243
+    ],
+    "attitude_rad": [
+      0.1569,
+      -0.0576,
+      3.1203
+    ],
+    "object_counts": {
+      "Car": 4,
+      "Bicycle": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 259,
+        "left": 556,
+        "height": 98,
+        "width": 157
+      },
+      {
+        "class": "Car",
+        "top": 247,
+        "left": 1340,
+        "height": 71,
+        "width": 145
+      },
+      {
+        "class": "Bicycle",
+        "top": 278,
+        "left": 921,
+        "height": 54,
+        "width": 69
+      },
+      {
+        "class": "Car",
+        "top": 242,
+        "left": 816,
+        "height": 34,
+        "width": 88
+      },
+      {
+        "class": "Car",
+        "top": 214,
+        "left": 270,
+        "height": 57,
+        "width": 79
+      }
+    ]
+  },
+  {
+    "frame_id": 9,
+    "image_name": "frame_20190906150731_x_0000140.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709816624673,
+    "longitude": 10.188421015332457,
+    "altitude_m": 9.6,
+    "linear_vel": [
+      -0.0087,
+      -0.1098,
+      -1.937
+    ],
+    "attitude_rad": [
+      0.0964,
+      -0.056,
+      3.1311
+    ],
+    "object_counts": {
+      "Bicycle": 1,
+      "Human": 2,
+      "Car": 2
+    },
+    "bboxes": [
+      {
+        "class": "Bicycle",
+        "top": 331,
+        "left": 1060,
+        "height": 53,
+        "width": 63
+      },
+      {
+        "class": "Human",
+        "top": 303,
+        "left": 1820,
+        "height": 59,
+        "width": 37
+      },
+      {
+        "class": "Human",
+        "top": 309,
+        "left": 1703,
+        "height": 55,
+        "width": 27
+      },
+      {
+        "class": "Car",
+        "top": 300,
+        "left": 1521,
+        "height": 64,
+        "width": 112
+      },
+      {
+        "class": "Car",
+        "top": 283,
+        "left": 684,
+        "height": 39,
+        "width": 92
+      }
+    ]
+  },
+  {
+    "frame_id": 10,
+    "image_name": "frame_20190906150731_x_0000145.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207097672307434,
+    "longitude": 10.188419973883114,
+    "altitude_m": 11.36,
+    "linear_vel": [
+      -0.033,
+      0.1596,
+      -0.4221
+    ],
+    "attitude_rad": [
+      0.1519,
+      -0.0229,
+      3.1274
+    ],
+    "object_counts": {
+      "Car": 3,
+      "Human": 1,
+      "Bicycle": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 310,
+        "left": 570,
+        "height": 42,
+        "width": 93
+      },
+      {
+        "class": "Car",
+        "top": 365,
+        "left": 1003,
+        "height": 55,
+        "width": 104
+      },
+      {
+        "class": "Car",
+        "top": 326,
+        "left": 1708,
+        "height": 38,
+        "width": 71
+      },
+      {
+        "class": "Human",
+        "top": 341,
+        "left": 1827,
+        "height": 35,
+        "width": 20
+      },
+      {
+        "class": "Bicycle",
+        "top": 361,
+        "left": 1228,
+        "height": 53,
+        "width": 47
+      }
+    ]
+  },
+  {
+    "frame_id": 11,
+    "image_name": "frame_20190906150731_x_0000150.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709819136879,
+    "longitude": 10.188417997445477,
+    "altitude_m": 11.68,
+    "linear_vel": [
+      0.0276,
+      -0.2706,
+      -0.2871
+    ],
+    "attitude_rad": [
+      0.0641,
+      -0.0604,
+      3.0614
+    ],
+    "object_counts": {
+      "Car": 4,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 304,
+        "left": 613,
+        "height": 104,
+        "width": 107
+      },
+      {
+        "class": "Car",
+        "top": 392,
+        "left": 185,
+        "height": 123,
+        "width": 171
+      },
+      {
+        "class": "Car",
+        "top": 352,
+        "left": 1375,
+        "height": 103,
+        "width": 123
+      },
+      {
+        "class": "Car",
+        "top": 297,
+        "left": 0,
+        "height": 103,
+        "width": 66
+      },
+      {
+        "class": "Human",
+        "top": 367,
+        "left": 1565,
+        "height": 70,
+        "width": 54
+      }
+    ]
+  },
+  {
+    "frame_id": 12,
+    "image_name": "frame_20190906150731_x_0000155.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709835222384,
+    "longitude": 10.188415594361798,
+    "altitude_m": 11.63,
+    "linear_vel": [
+      0.0307,
+      -0.0103,
+      -0.1949
+    ],
+    "attitude_rad": [
+      0.1351,
+      0.0049,
+      2.5983
+    ],
+    "object_counts": {
+      "Car": 3,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 409,
+        "left": 938,
+        "height": 69,
+        "width": 97
+      },
+      {
+        "class": "Car",
+        "top": 385,
+        "left": 497,
+        "height": 73,
+        "width": 120
+      },
+      {
+        "class": "Car",
+        "top": 302,
+        "left": 442,
+        "height": 55,
+        "width": 65
+      },
+      {
+        "class": "Human",
+        "top": 475,
+        "left": 424,
+        "height": 79,
+        "width": 59
+      }
+    ]
+  },
+  {
+    "frame_id": 13,
+    "image_name": "frame_20190906150731_x_0000160.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709840369851,
+    "longitude": 10.188415533359494,
+    "altitude_m": 11.93,
+    "linear_vel": [
+      0.0342,
+      0.0713,
+      -0.1358
+    ],
+    "attitude_rad": [
+      0.1655,
+      0.0025,
+      2.5993
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 5
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 470,
+        "left": 462,
+        "height": 136,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 404,
+        "left": 1096,
+        "height": 145,
+        "width": 229
+      },
+      {
+        "class": "Car",
+        "top": 358,
+        "left": 567,
+        "height": 149,
+        "width": 202
+      },
+      {
+        "class": "Car",
+        "top": 305,
+        "left": 249,
+        "height": 86,
+        "width": 105
+      },
+      {
+        "class": "Car",
+        "top": 305,
+        "left": 0,
+        "height": 90,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 219,
+        "left": 1141,
+        "height": 44,
+        "width": 48
+      }
+    ]
+  },
+  {
+    "frame_id": 14,
+    "image_name": "frame_20190906150731_x_0000165.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098568343426,
+    "longitude": 10.188415923305465,
+    "altitude_m": 12.1,
+    "linear_vel": [
+      -0.0096,
+      0.0018,
+      -0.2626
+    ],
+    "attitude_rad": [
+      0.1778,
+      0.0105,
+      2.5982
+    ],
+    "object_counts": {
+      "Car": 10,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 412,
+        "left": 772,
+        "height": 99,
+        "width": 171
+      },
+      {
+        "class": "Car",
+        "top": 420,
+        "left": 1371,
+        "height": 79,
+        "width": 147
+      },
+      {
+        "class": "Car",
+        "top": 332,
+        "left": 1387,
+        "height": 64,
+        "width": 107
+      },
+      {
+        "class": "Car",
+        "top": 346,
+        "left": 117,
+        "height": 33,
+        "width": 84
+      },
+      {
+        "class": "Car",
+        "top": 315,
+        "left": 131,
+        "height": 34,
+        "width": 76
+      },
+      {
+        "class": "Human",
+        "top": 503,
+        "left": 517,
+        "height": 68,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 244,
+        "left": 1109,
+        "height": 25,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 252,
+        "left": 74,
+        "height": 17,
+        "width": 51
+      },
+      {
+        "class": "Car",
+        "top": 243,
+        "left": 0,
+        "height": 23,
+        "width": 18
+      },
+      {
+        "class": "Car",
+        "top": 243,
+        "left": 20,
+        "height": 25,
+        "width": 31
+      },
+      {
+        "class": "Car",
+        "top": 247,
+        "left": 54,
+        "height": 24,
+        "width": 28
+      }
+    ]
+  },
+  {
+    "frame_id": 15,
+    "image_name": "frame_20190906150731_x_0000170.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709820252647,
+    "longitude": 10.188413526297342,
+    "altitude_m": 14.45,
+    "linear_vel": [
+      -0.1106,
+      -0.2001,
+      -2.528
+    ],
+    "attitude_rad": [
+      0.1284,
+      -0.0352,
+      2.6048
+    ],
+    "object_counts": {
+      "Car": 7
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 473,
+        "left": 1607,
+        "height": 75,
+        "width": 119
+      },
+      {
+        "class": "Car",
+        "top": 364,
+        "left": 1226,
+        "height": 63,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 278,
+        "left": 1056,
+        "height": 23,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 473,
+        "left": 960,
+        "height": 71,
+        "width": 146
+      },
+      {
+        "class": "Car",
+        "top": 347,
+        "left": 453,
+        "height": 52,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 368,
+        "left": 193,
+        "height": 61,
+        "width": 86
+      },
+      {
+        "class": "Car",
+        "top": 261,
+        "left": 6,
+        "height": 38,
+        "width": 95
+      }
+    ]
+  },
+  {
+    "frame_id": 16,
+    "image_name": "frame_20190906150731_x_0000175.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709827124516,
+    "longitude": 10.188413333976632,
+    "altitude_m": 15.59,
+    "linear_vel": [
+      0.0285,
+      -0.0582,
+      -1.3127
+    ],
+    "attitude_rad": [
+      0.1261,
+      -0.0504,
+      2.6046
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 4,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 595,
+        "left": 615,
+        "height": 86,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 484,
+        "left": 1211,
+        "height": 110,
+        "width": 206
+      },
+      {
+        "class": "Van",
+        "top": 364,
+        "left": 1078,
+        "height": 72,
+        "width": 84
+      },
+      {
+        "class": "Car",
+        "top": 291,
+        "left": 1023,
+        "height": 45,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 242,
+        "left": 1118,
+        "height": 46,
+        "width": 40
+      },
+      {
+        "class": "Van",
+        "top": 350,
+        "left": 280,
+        "height": 56,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 411,
+        "left": 298,
+        "height": 53,
+        "width": 82
+      }
+    ]
+  },
+  {
+    "frame_id": 17,
+    "image_name": "frame_20190906150731_x_0000180.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709803672741,
+    "longitude": 10.188414050769122,
+    "altitude_m": 17.01,
+    "linear_vel": [
+      -0.106,
+      0.1053,
+      -1.8001
+    ],
+    "attitude_rad": [
+      0.1387,
+      -0.0227,
+      2.5962
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 5
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 439,
+        "left": 192,
+        "height": 21,
+        "width": 64
+      },
+      {
+        "class": "Car",
+        "top": 547,
+        "left": 1471,
+        "height": 52,
+        "width": 127
+      },
+      {
+        "class": "Car",
+        "top": 329,
+        "left": 995,
+        "height": 33,
+        "width": 34
+      },
+      {
+        "class": "Car",
+        "top": 288,
+        "left": 1094,
+        "height": 20,
+        "width": 24
+      },
+      {
+        "class": "Car",
+        "top": 464,
+        "left": 349,
+        "height": 85,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 393,
+        "left": 75,
+        "height": 52,
+        "width": 109
+      }
+    ]
+  },
+  {
+    "frame_id": 18,
+    "image_name": "frame_20190906150731_x_0000185.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709760135593,
+    "longitude": 10.18841409487089,
+    "altitude_m": 18.46,
+    "linear_vel": [
+      0.1052,
+      0.1048,
+      -0.2587
+    ],
+    "attitude_rad": [
+      0.1046,
+      -0.0273,
+      2.6036
+    ],
+    "object_counts": {
+      "Human": 2,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 552,
+        "left": 1800,
+        "height": 5,
+        "width": 120
+      },
+      {
+        "class": "Human",
+        "top": 719,
+        "left": 658,
+        "height": 106,
+        "width": 163
+      },
+      {
+        "class": "Car",
+        "top": 583,
+        "left": 1771,
+        "height": 118,
+        "width": 146
+      },
+      {
+        "class": "Car",
+        "top": 573,
+        "left": 401,
+        "height": 104,
+        "width": 203
+      },
+      {
+        "class": "Car",
+        "top": 827,
+        "left": 237,
+        "height": 181,
+        "width": 225
+      }
+    ]
+  },
+  {
+    "frame_id": 19,
+    "image_name": "frame_20190906150731_x_0000190.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709826842664,
+    "longitude": 10.188416028471215,
+    "altitude_m": 18.63,
+    "linear_vel": [
+      0.0168,
+      0.0956,
+      -0.1264
+    ],
+    "attitude_rad": [
+      0.1802,
+      -0.0111,
+      2.6
+    ],
+    "object_counts": {
+      "Car": 3,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 781,
+        "left": 417,
+        "height": 163,
+        "width": 202
+      },
+      {
+        "class": "Car",
+        "top": 565,
+        "left": 547,
+        "height": 144,
+        "width": 148
+      },
+      {
+        "class": "Human",
+        "top": 743,
+        "left": 763,
+        "height": 86,
+        "width": 110
+      },
+      {
+        "class": "Car",
+        "top": 368,
+        "left": 1035,
+        "height": 52,
+        "width": 81
+      }
+    ]
+  },
+  {
+    "frame_id": 20,
+    "image_name": "frame_20190906150731_x_0000195.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070976232502,
+    "longitude": 10.188416345603011,
+    "altitude_m": 19.14,
+    "linear_vel": [
+      -0.3017,
+      -0.1941,
+      -2.1018
+    ],
+    "attitude_rad": [
+      0.1881,
+      0.0022,
+      2.5958
+    ],
+    "object_counts": {
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 569,
+        "left": 715,
+        "height": 120,
+        "width": 132
+      },
+      {
+        "class": "Car",
+        "top": 733,
+        "left": 551,
+        "height": 96,
+        "width": 156
+      },
+      {
+        "class": "Car",
+        "top": 405,
+        "left": 419,
+        "height": 96,
+        "width": 84
+      }
+    ]
+  },
+  {
+    "frame_id": 21,
+    "image_name": "frame_20190906150731_x_0000200.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709681193818,
+    "longitude": 10.188415760252289,
+    "altitude_m": 20.46,
+    "linear_vel": [
+      -0.0398,
+      -0.0634,
+      -1.7615
+    ],
+    "attitude_rad": [
+      0.2134,
+      0.0189,
+      2.6003
+    ],
+    "object_counts": {
+      "Car": 4,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 713,
+        "left": 693,
+        "height": 84,
+        "width": 162
+      },
+      {
+        "class": "Car",
+        "top": 606,
+        "left": 891,
+        "height": 92,
+        "width": 139
+      },
+      {
+        "class": "Human",
+        "top": 729,
+        "left": 907,
+        "height": 96,
+        "width": 40
+      },
+      {
+        "class": "Car",
+        "top": 471,
+        "left": 221,
+        "height": 48,
+        "width": 111
+      },
+      {
+        "class": "Car",
+        "top": 340,
+        "left": 0,
+        "height": 48,
+        "width": 141
+      }
+    ]
+  },
+  {
+    "frame_id": 22,
+    "image_name": "frame_20190906150731_x_0000205.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709668900124,
+    "longitude": 10.1884136253752,
+    "altitude_m": 22.81,
+    "linear_vel": [
+      0.1038,
+      0.0685,
+      -0.8524
+    ],
+    "attitude_rad": [
+      0.1495,
+      -0.0124,
+      2.5977
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 6
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 798,
+        "left": 944,
+        "height": 62,
+        "width": 31
+      },
+      {
+        "class": "Car",
+        "top": 729,
+        "left": 896,
+        "height": 55,
+        "width": 102
+      },
+      {
+        "class": "Car",
+        "top": 637,
+        "left": 1036,
+        "height": 52,
+        "width": 76
+      },
+      {
+        "class": "Car",
+        "top": 493,
+        "left": 51,
+        "height": 40,
+        "width": 65
+      },
+      {
+        "class": "Car",
+        "top": 371,
+        "left": 51,
+        "height": 30,
+        "width": 46
+      },
+      {
+        "class": "Car",
+        "top": 378,
+        "left": 19,
+        "height": 20,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 368,
+        "left": 5,
+        "height": 28,
+        "width": 25
+      }
+    ]
+  },
+  {
+    "frame_id": 23,
+    "image_name": "frame_20190906150731_x_0000210.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207097281327854,
+    "longitude": 10.188415560088865,
+    "altitude_m": 23.67,
+    "linear_vel": [
+      0.0957,
+      0.0863,
+      -0.3616
+    ],
+    "attitude_rad": [
+      0.1978,
+      0.0117,
+      2.5999
+    ],
+    "object_counts": {
+      "Car": 7
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 719,
+        "left": 1089,
+        "height": 53,
+        "width": 103
+      },
+      {
+        "class": "Car",
+        "top": 596,
+        "left": 1118,
+        "height": 50,
+        "width": 39
+      },
+      {
+        "class": "Car",
+        "top": 556,
+        "left": 1471,
+        "height": 33,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 389,
+        "left": 61,
+        "height": 28,
+        "width": 57
+      },
+      {
+        "class": "Car",
+        "top": 382,
+        "left": 48,
+        "height": 31,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 382,
+        "left": 33,
+        "height": 22,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 376,
+        "left": 0,
+        "height": 34,
+        "width": 48
+      }
+    ]
+  },
+  {
+    "frame_id": 24,
+    "image_name": "frame_20190906150731_x_0000215.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709808611933,
+    "longitude": 10.188416723983833,
+    "altitude_m": 23.83,
+    "linear_vel": [
+      0.0533,
+      -0.0019,
+      -0.0492
+    ],
+    "attitude_rad": [
+      0.2281,
+      -0.0076,
+      2.5987
+    ],
+    "object_counts": {
+      "Car": 9,
+      "Human": 1,
+      "Trailer": 3
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 638,
+        "left": 1107,
+        "height": 43,
+        "width": 88
+      },
+      {
+        "class": "Car",
+        "top": 792,
+        "left": 1314,
+        "height": 55,
+        "width": 111
+      },
+      {
+        "class": "Car",
+        "top": 624,
+        "left": 1393,
+        "height": 54,
+        "width": 109
+      },
+      {
+        "class": "Car",
+        "top": 641,
+        "left": 535,
+        "height": 49,
+        "width": 94
+      },
+      {
+        "class": "Human",
+        "top": 896,
+        "left": 1046,
+        "height": 59,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 468,
+        "left": 80,
+        "height": 28,
+        "width": 57
+      },
+      {
+        "class": "Car",
+        "top": 468,
+        "left": 9,
+        "height": 19,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 462,
+        "left": 54,
+        "height": 35,
+        "width": 40
+      },
+      {
+        "class": "Car",
+        "top": 374,
+        "left": 760,
+        "height": 14,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 372,
+        "left": 726,
+        "height": 14,
+        "width": 43
+      },
+      {
+        "class": "Trailer",
+        "top": 375,
+        "left": 528,
+        "height": 27,
+        "width": 63
+      },
+      {
+        "class": "Trailer",
+        "top": 393,
+        "left": 385,
+        "height": 23,
+        "width": 57
+      },
+      {
+        "class": "Trailer",
+        "top": 382,
+        "left": 435,
+        "height": 28,
+        "width": 47
+      }
+    ]
+  },
+  {
+    "frame_id": 25,
+    "image_name": "frame_20190906150731_x_0000220.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709823178764,
+    "longitude": 10.188416952036228,
+    "altitude_m": 23.84,
+    "linear_vel": [
+      -0.0233,
+      -0.0447,
+      -0.1539
+    ],
+    "attitude_rad": [
+      0.2056,
+      0.0262,
+      2.6024
+    ],
+    "object_counts": {
+      "Car": 5,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 579,
+        "left": 502,
+        "height": 91,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 713,
+        "left": 1557,
+        "height": 79,
+        "width": 154
+      },
+      {
+        "class": "Car",
+        "top": 540,
+        "left": 1299,
+        "height": 76,
+        "width": 140
+      },
+      {
+        "class": "Car",
+        "top": 488,
+        "left": 1102,
+        "height": 81,
+        "width": 58
+      },
+      {
+        "class": "Car",
+        "top": 509,
+        "left": 600,
+        "height": 43,
+        "width": 86
+      },
+      {
+        "class": "Human",
+        "top": 809,
+        "left": 1073,
+        "height": 66,
+        "width": 77
+      }
+    ]
+  },
+  {
+    "frame_id": 26,
+    "image_name": "frame_20190906150731_x_0000225.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709776266063,
+    "longitude": 10.188415556835203,
+    "altitude_m": 23.96,
+    "linear_vel": [
+      -0.0008,
+      -0.1283,
+      -0.0962
+    ],
+    "attitude_rad": [
+      0.1459,
+      0.0082,
+      2.5974
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 4
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 759,
+        "left": 1144,
+        "height": 56,
+        "width": 37
+      },
+      {
+        "class": "Car",
+        "top": 507,
+        "left": 1243,
+        "height": 45,
+        "width": 90
+      },
+      {
+        "class": "Car",
+        "top": 424,
+        "left": 1080,
+        "height": 47,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 602,
+        "left": 518,
+        "height": 75,
+        "width": 61
+      },
+      {
+        "class": "Car",
+        "top": 476,
+        "left": 464,
+        "height": 36,
+        "width": 78
+      }
+    ]
+  },
+  {
+    "frame_id": 27,
+    "image_name": "frame_20190906150731_x_0000230.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070973440245,
+    "longitude": 10.18841426709908,
+    "altitude_m": 24.04,
+    "linear_vel": [
+      -0.0013,
+      0.0463,
+      -0.0085
+    ],
+    "attitude_rad": [
+      0.1623,
+      0.0362,
+      2.6046
+    ],
+    "object_counts": {
+      "Car": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 653,
+        "left": 571,
+        "height": 57,
+        "width": 81
+      }
+    ]
+  },
+  {
+    "frame_id": 28,
+    "image_name": "frame_20190906150731_x_0000235.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709717719067,
+    "longitude": 10.188414661229533,
+    "altitude_m": 24.29,
+    "linear_vel": [
+      -0.0081,
+      0.0652,
+      0.3234
+    ],
+    "attitude_rad": [
+      0.1532,
+      0.0342,
+      2.6053
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 5
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 735,
+        "left": 1238,
+        "height": 78,
+        "width": 36
+      },
+      {
+        "class": "Car",
+        "top": 655,
+        "left": 664,
+        "height": 81,
+        "width": 137
+      },
+      {
+        "class": "Car",
+        "top": 472,
+        "left": 1065,
+        "height": 52,
+        "width": 94
+      },
+      {
+        "class": "Car",
+        "top": 360,
+        "left": 1106,
+        "height": 51,
+        "width": 51
+      },
+      {
+        "class": "Car",
+        "top": 485,
+        "left": 138,
+        "height": 44,
+        "width": 83
+      },
+      {
+        "class": "Car",
+        "top": 456,
+        "left": 152,
+        "height": 32,
+        "width": 72
+      }
+    ]
+  },
+  {
+    "frame_id": 29,
+    "image_name": "frame_20190906150731_x_0000240.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709736715431,
+    "longitude": 10.188415021630965,
+    "altitude_m": 23.96,
+    "linear_vel": [
+      0.1042,
+      0.051,
+      0.0753
+    ],
+    "attitude_rad": [
+      0.1528,
+      0.0213,
+      2.5976
+    ],
+    "object_counts": {
+      "Car": 5,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 670,
+        "left": 804,
+        "height": 51,
+        "width": 146
+      },
+      {
+        "class": "Car",
+        "top": 499,
+        "left": 225,
+        "height": 52,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 428,
+        "left": 0,
+        "height": 71,
+        "width": 46
+      },
+      {
+        "class": "Car",
+        "top": 304,
+        "left": 0,
+        "height": 60,
+        "width": 169
+      },
+      {
+        "class": "Car",
+        "top": 336,
+        "left": 1137,
+        "height": 48,
+        "width": 44
+      },
+      {
+        "class": "Human",
+        "top": 732,
+        "left": 1287,
+        "height": 55,
+        "width": 27
+      }
+    ]
+  },
+  {
+    "frame_id": 30,
+    "image_name": "frame_20190906150731_x_0000245.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207097570458,
+    "longitude": 10.18841523888137,
+    "altitude_m": 24.25,
+    "linear_vel": [
+      0.0207,
+      -0.0108,
+      -0.6233
+    ],
+    "attitude_rad": [
+      0.1658,
+      0.007,
+      2.5984
+    ],
+    "object_counts": {
+      "Car": 2,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 675,
+        "left": 962,
+        "height": 81,
+        "width": 142
+      },
+      {
+        "class": "Car",
+        "top": 512,
+        "left": 297,
+        "height": 80,
+        "width": 135
+      },
+      {
+        "class": "Truck",
+        "top": 444,
+        "left": 0,
+        "height": 102,
+        "width": 144
+      }
+    ]
+  },
+  {
+    "frame_id": 31,
+    "image_name": "frame_20190906150731_x_0000250.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709801864256,
+    "longitude": 10.188415440468221,
+    "altitude_m": 25.26,
+    "linear_vel": [
+      0.0561,
+      0.0531,
+      -1.1114
+    ],
+    "attitude_rad": [
+      0.1944,
+      -0.0094,
+      2.5993
+    ],
+    "object_counts": {
+      "Car": 3,
+      "Human": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 682,
+        "left": 1140,
+        "height": 84,
+        "width": 137
+      },
+      {
+        "class": "Human",
+        "top": 757,
+        "left": 1341,
+        "height": 67,
+        "width": 55
+      },
+      {
+        "class": "Car",
+        "top": 563,
+        "left": 362,
+        "height": 67,
+        "width": 91
+      },
+      {
+        "class": "Truck",
+        "top": 475,
+        "left": 57,
+        "height": 88,
+        "width": 183
+      },
+      {
+        "class": "Car",
+        "top": 294,
+        "left": 1137,
+        "height": 34,
+        "width": 29
+      }
+    ]
+  },
+  {
+    "frame_id": 32,
+    "image_name": "frame_20190906150731_x_0000255.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709837648588,
+    "longitude": 10.188415962663978,
+    "altitude_m": 25.85,
+    "linear_vel": [
+      0.0386,
+      0.0291,
+      -0.1648
+    ],
+    "attitude_rad": [
+      0.1869,
+      -0.0158,
+      2.5971
+    ],
+    "object_counts": {
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 554,
+        "left": 174,
+        "height": 85,
+        "width": 149
+      }
+    ]
+  },
+  {
+    "frame_id": 33,
+    "image_name": "frame_20190906150731_x_0000260.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709858593248,
+    "longitude": 10.188415483574683,
+    "altitude_m": 26.04,
+    "linear_vel": [
+      -0.0204,
+      -0.0063,
+      -0.0333
+    ],
+    "attitude_rad": [
+      0.1676,
+      -0.0201,
+      2.5963
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 8,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 509,
+        "left": 268,
+        "height": 103,
+        "width": 153
+      },
+      {
+        "class": "Car",
+        "top": 496,
+        "left": 445,
+        "height": 54,
+        "width": 80
+      },
+      {
+        "class": "Car",
+        "top": 655,
+        "left": 488,
+        "height": 58,
+        "width": 97
+      },
+      {
+        "class": "Car",
+        "top": 714,
+        "left": 1528,
+        "height": 63,
+        "width": 144
+      },
+      {
+        "class": "Human",
+        "top": 776,
+        "left": 1440,
+        "height": 55,
+        "width": 23
+      },
+      {
+        "class": "Car",
+        "top": 350,
+        "left": 1083,
+        "height": 39,
+        "width": 33
+      },
+      {
+        "class": "Car",
+        "top": 363,
+        "left": 94,
+        "height": 25,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 362,
+        "left": 69,
+        "height": 22,
+        "width": 36
+      },
+      {
+        "class": "Car",
+        "top": 349,
+        "left": 14,
+        "height": 25,
+        "width": 67
+      },
+      {
+        "class": "Car",
+        "top": 348,
+        "left": 1,
+        "height": 27,
+        "width": 17
+      }
+    ]
+  },
+  {
+    "frame_id": 34,
+    "image_name": "frame_20190906150731_x_0000265.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709874031205,
+    "longitude": 10.188414845538471,
+    "altitude_m": 26.11,
+    "linear_vel": [
+      0.0048,
+      -0.003,
+      0.1181
+    ],
+    "attitude_rad": [
+      0.1598,
+      -0.0417,
+      2.5982
+    ],
+    "object_counts": {
+      "Car": 8,
+      "Human": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 618,
+        "left": 613,
+        "height": 72,
+        "width": 104
+      },
+      {
+        "class": "Human",
+        "top": 703,
+        "left": 1470,
+        "height": 54,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 659,
+        "left": 1751,
+        "height": 73,
+        "width": 132
+      },
+      {
+        "class": "Truck",
+        "top": 466,
+        "left": 338,
+        "height": 105,
+        "width": 152
+      },
+      {
+        "class": "Car",
+        "top": 429,
+        "left": 286,
+        "height": 39,
+        "width": 86
+      },
+      {
+        "class": "Car",
+        "top": 317,
+        "left": 1055,
+        "height": 27,
+        "width": 32
+      },
+      {
+        "class": "Car",
+        "top": 290,
+        "left": 87,
+        "height": 29,
+        "width": 50
+      },
+      {
+        "class": "Car",
+        "top": 296,
+        "left": 69,
+        "height": 18,
+        "width": 34
+      },
+      {
+        "class": "Car",
+        "top": 288,
+        "left": 55,
+        "height": 23,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 282,
+        "left": 21,
+        "height": 26,
+        "width": 47
+      }
+    ]
+  },
+  {
+    "frame_id": 35,
+    "image_name": "frame_20190906150731_x_0000270.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709867108923,
+    "longitude": 10.188414534584007,
+    "altitude_m": 26.22,
+    "linear_vel": [
+      -0.1485,
+      -0.0051,
+      -0.7397
+    ],
+    "attitude_rad": [
+      0.1569,
+      -0.0232,
+      2.601
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 7,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 488,
+        "left": 391,
+        "height": 140,
+        "width": 130
+      },
+      {
+        "class": "Car",
+        "top": 642,
+        "left": 762,
+        "height": 56,
+        "width": 116
+      },
+      {
+        "class": "Car",
+        "top": 963,
+        "left": 325,
+        "height": 105,
+        "width": 192
+      },
+      {
+        "class": "Car",
+        "top": 439,
+        "left": 125,
+        "height": 67,
+        "width": 73
+      },
+      {
+        "class": "Car",
+        "top": 331,
+        "left": 987,
+        "height": 84,
+        "width": 70
+      },
+      {
+        "class": "Human",
+        "top": 708,
+        "left": 1498,
+        "height": 63,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 282,
+        "left": 90,
+        "height": 70,
+        "width": 17
+      },
+      {
+        "class": "Car",
+        "top": 271,
+        "left": 65,
+        "height": 74,
+        "width": 18
+      },
+      {
+        "class": "Car",
+        "top": 250,
+        "left": 13,
+        "height": 91,
+        "width": 38
+      }
+    ]
+  },
+  {
+    "frame_id": 36,
+    "image_name": "frame_20190906150731_x_0000275.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709773376362,
+    "longitude": 10.188414534506906,
+    "altitude_m": 27.41,
+    "linear_vel": [
+      -0.0098,
+      0.1011,
+      -1.3072
+    ],
+    "attitude_rad": [
+      0.1682,
+      0.0048,
+      2.6011
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Car": 6,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 744,
+        "left": 1531,
+        "height": 52,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 375,
+        "left": 953,
+        "height": 47,
+        "width": 47
+      },
+      {
+        "class": "Car",
+        "top": 674,
+        "left": 940,
+        "height": 63,
+        "width": 131
+      },
+      {
+        "class": "Car",
+        "top": 930,
+        "left": 457,
+        "height": 116,
+        "width": 115
+      },
+      {
+        "class": "Truck",
+        "top": 551,
+        "left": 451,
+        "height": 143,
+        "width": 170
+      },
+      {
+        "class": "Car",
+        "top": 314,
+        "left": 73,
+        "height": 31,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 310,
+        "left": 46,
+        "height": 30,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 305,
+        "left": 0,
+        "height": 35,
+        "width": 48
+      }
+    ]
+  },
+  {
+    "frame_id": 37,
+    "image_name": "frame_20190906150731_x_0000280.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709732047613,
+    "longitude": 10.188414441202372,
+    "altitude_m": 29.18,
+    "linear_vel": [
+      0.1221,
+      0.1244,
+      -0.6122
+    ],
+    "attitude_rad": [
+      0.1823,
+      -0.0116,
+      2.6009
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 636,
+        "left": 528,
+        "height": 114,
+        "width": 199
+      },
+      {
+        "class": "Car",
+        "top": 712,
+        "left": 1152,
+        "height": 46,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 943,
+        "left": 502,
+        "height": 88,
+        "width": 118
+      },
+      {
+        "class": "Car",
+        "top": 323,
+        "left": 0,
+        "height": 39,
+        "width": 109
+      }
+    ]
+  },
+  {
+    "frame_id": 38,
+    "image_name": "frame_20190906150731_x_0000285.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709816349956,
+    "longitude": 10.18841586761612,
+    "altitude_m": 29.48,
+    "linear_vel": [
+      0.028,
+      -0.0517,
+      -0.2457
+    ],
+    "attitude_rad": [
+      0.1954,
+      -0.0177,
+      2.6026
+    ],
+    "object_counts": {
+      "Car": 2,
+      "Human": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 755,
+        "left": 1384,
+        "height": 40,
+        "width": 101
+      },
+      {
+        "class": "Human",
+        "top": 824,
+        "left": 1616,
+        "height": 43,
+        "width": 28
+      },
+      {
+        "class": "Truck",
+        "top": 704,
+        "left": 665,
+        "height": 104,
+        "width": 205
+      },
+      {
+        "class": "Car",
+        "top": 932,
+        "left": 567,
+        "height": 86,
+        "width": 97
+      }
+    ]
+  },
+  {
+    "frame_id": 39,
+    "image_name": "frame_20190906150731_x_0000290.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709838084892,
+    "longitude": 10.188414810790595,
+    "altitude_m": 29.72,
+    "linear_vel": [
+      0.0183,
+      -0.0049,
+      -0.0408
+    ],
+    "attitude_rad": [
+      0.175,
+      -0.0285,
+      2.6009
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 3,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 702,
+        "left": 821,
+        "height": 118,
+        "width": 226
+      },
+      {
+        "class": "Car",
+        "top": 882,
+        "left": 633,
+        "height": 74,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 338,
+        "left": 0,
+        "height": 66,
+        "width": 137
+      },
+      {
+        "class": "Car",
+        "top": 768,
+        "left": 1630,
+        "height": 59,
+        "width": 148
+      },
+      {
+        "class": "Human",
+        "top": 823,
+        "left": 1649,
+        "height": 55,
+        "width": 43
+      }
+    ]
+  },
+  {
+    "frame_id": 40,
+    "image_name": "frame_20190906150731_x_0000295.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709851903427,
+    "longitude": 10.188414389427514,
+    "altitude_m": 29.71,
+    "linear_vel": [
+      -0.0288,
+      0.027,
+      -0.0084
+    ],
+    "attitude_rad": [
+      0.1716,
+      -0.0216,
+      2.599
+    ],
+    "object_counts": {
+      "Car": 5,
+      "Human": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 302,
+        "left": 0,
+        "height": 56,
+        "width": 161
+      },
+      {
+        "class": "Car",
+        "top": 497,
+        "left": 0,
+        "height": 42,
+        "width": 86
+      },
+      {
+        "class": "Car",
+        "top": 537,
+        "left": 1510,
+        "height": 50,
+        "width": 73
+      },
+      {
+        "class": "Human",
+        "top": 776,
+        "left": 1685,
+        "height": 69,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 800,
+        "left": 737,
+        "height": 66,
+        "width": 138
+      },
+      {
+        "class": "Truck",
+        "top": 662,
+        "left": 976,
+        "height": 115,
+        "width": 270
+      },
+      {
+        "class": "Car",
+        "top": 270,
+        "left": 1111,
+        "height": 19,
+        "width": 71
+      }
+    ]
+  },
+  {
+    "frame_id": 41,
+    "image_name": "frame_20190906150731_x_0000300.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709838255731,
+    "longitude": 10.188414664400486,
+    "altitude_m": 29.63,
+    "linear_vel": [
+      -0.0448,
+      0.0217,
+      0.0297
+    ],
+    "attitude_rad": [
+      0.1707,
+      -0.008,
+      2.5989
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 6,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 675,
+        "left": 1202,
+        "height": 104,
+        "width": 233
+      },
+      {
+        "class": "Car",
+        "top": 526,
+        "left": 1329,
+        "height": 43,
+        "width": 144
+      },
+      {
+        "class": "Human",
+        "top": 782,
+        "left": 1744,
+        "height": 72,
+        "width": 40
+      },
+      {
+        "class": "Car",
+        "top": 739,
+        "left": 859,
+        "height": 80,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 517,
+        "left": 596,
+        "height": 52,
+        "width": 64
+      },
+      {
+        "class": "Car",
+        "top": 482,
+        "left": 106,
+        "height": 78,
+        "width": 101
+      },
+      {
+        "class": "Car",
+        "top": 275,
+        "left": 1115,
+        "height": 58,
+        "width": 26
+      },
+      {
+        "class": "Car",
+        "top": 307,
+        "left": 0,
+        "height": 52,
+        "width": 145
+      }
+    ]
+  },
+  {
+    "frame_id": 42,
+    "image_name": "frame_20190906150731_x_0000305.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098070301406,
+    "longitude": 10.188414643274816,
+    "altitude_m": 29.71,
+    "linear_vel": [
+      0.0322,
+      0.0214,
+      0.0229
+    ],
+    "attitude_rad": [
+      0.1865,
+      -0.0106,
+      2.6009
+    ],
+    "object_counts": {
+      "Human": 1,
+      "Truck": 1,
+      "Car": 6
+    },
+    "bboxes": [
+      {
+        "class": "Human",
+        "top": 782,
+        "left": 1773,
+        "height": 79,
+        "width": 96
+      },
+      {
+        "class": "Truck",
+        "top": 641,
+        "left": 1406,
+        "height": 149,
+        "width": 234
+      },
+      {
+        "class": "Car",
+        "top": 522,
+        "left": 1490,
+        "height": 65,
+        "width": 144
+      },
+      {
+        "class": "Car",
+        "top": 700,
+        "left": 979,
+        "height": 68,
+        "width": 90
+      },
+      {
+        "class": "Car",
+        "top": 505,
+        "left": 1233,
+        "height": 74,
+        "width": 147
+      },
+      {
+        "class": "Car",
+        "top": 307,
+        "left": 1064,
+        "height": 48,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 545,
+        "left": 530,
+        "height": 59,
+        "width": 56
+      },
+      {
+        "class": "Car",
+        "top": 497,
+        "left": 205,
+        "height": 101,
+        "width": 113
+      }
+    ]
+  },
+  {
+    "frame_id": 43,
+    "image_name": "frame_20190906150731_x_0000310.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207097972133276,
+    "longitude": 10.188414339003465,
+    "altitude_m": 29.71,
+    "linear_vel": [
+      -0.0318,
+      0.0035,
+      -0.0334
+    ],
+    "attitude_rad": [
+      0.1482,
+      0.0,
+      2.6007
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Human": 1,
+      "Car": 6
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 663,
+        "left": 1620,
+        "height": 124,
+        "width": 283
+      },
+      {
+        "class": "Human",
+        "top": 788,
+        "left": 1839,
+        "height": 66,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 527,
+        "left": 291,
+        "height": 73,
+        "width": 110
+      },
+      {
+        "class": "Car",
+        "top": 610,
+        "left": 473,
+        "height": 99,
+        "width": 120
+      },
+      {
+        "class": "Car",
+        "top": 503,
+        "left": 1168,
+        "height": 59,
+        "width": 83
+      },
+      {
+        "class": "Car",
+        "top": 517,
+        "left": 1390,
+        "height": 62,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 335,
+        "left": 1033,
+        "height": 43,
+        "width": 73
+      },
+      {
+        "class": "Car",
+        "top": 641,
+        "left": 1074,
+        "height": 96,
+        "width": 73
+      }
+    ]
+  },
+  {
+    "frame_id": 44,
+    "image_name": "frame_20190906150731_x_0000315.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709777921125,
+    "longitude": 10.188414450614859,
+    "altitude_m": 29.8,
+    "linear_vel": [
+      0.0363,
+      0.0151,
+      0.1349
+    ],
+    "attitude_rad": [
+      0.175,
+      -0.0214,
+      2.6005
+    ],
+    "object_counts": {
+      "Car": 10,
+      "Human": 1,
+      "Truck": 1,
+      "Trailer": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 598,
+        "left": 1115,
+        "height": 71,
+        "width": 64
+      },
+      {
+        "class": "Car",
+        "top": 509,
+        "left": 1301,
+        "height": 71,
+        "width": 84
+      },
+      {
+        "class": "Car",
+        "top": 489,
+        "left": 1038,
+        "height": 68,
+        "width": 113
+      },
+      {
+        "class": "Car",
+        "top": 364,
+        "left": 1021,
+        "height": 38,
+        "width": 51
+      },
+      {
+        "class": "Car",
+        "top": 694,
+        "left": 414,
+        "height": 147,
+        "width": 122
+      },
+      {
+        "class": "Car",
+        "top": 532,
+        "left": 378,
+        "height": 111,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 283,
+        "left": 2,
+        "height": 92,
+        "width": 153
+      },
+      {
+        "class": "Human",
+        "top": 799,
+        "left": 1894,
+        "height": 61,
+        "width": 23
+      },
+      {
+        "class": "Truck",
+        "top": 713,
+        "left": 1862,
+        "height": 71,
+        "width": 58
+      },
+      {
+        "class": "Car",
+        "top": 208,
+        "left": 649,
+        "height": 14,
+        "width": 29
+      },
+      {
+        "class": "Car",
+        "top": 201,
+        "left": 769,
+        "height": 23,
+        "width": 27
+      },
+      {
+        "class": "Car",
+        "top": 206,
+        "left": 802,
+        "height": 18,
+        "width": 28
+      },
+      {
+        "class": "Trailer",
+        "top": 189,
+        "left": 390,
+        "height": 74,
+        "width": 228
+      }
+    ]
+  },
+  {
+    "frame_id": 45,
+    "image_name": "frame_20190906150731_x_0000320.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709797459345,
+    "longitude": 10.18841448953544,
+    "altitude_m": 29.61,
+    "linear_vel": [
+      -0.015,
+      0.0182,
+      0.0506
+    ],
+    "attitude_rad": [
+      0.1626,
+      -0.0181,
+      2.6012
+    ],
+    "object_counts": {
+      "Van": 2,
+      "Truck": 4,
+      "Car": 8,
+      "Motorbike": 1
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 869,
+        "left": 258,
+        "height": 111,
+        "width": 167
+      },
+      {
+        "class": "Van",
+        "top": 604,
+        "left": 449,
+        "height": 109,
+        "width": 114
+      },
+      {
+        "class": "Truck",
+        "top": 225,
+        "left": 388,
+        "height": 47,
+        "width": 53
+      },
+      {
+        "class": "Truck",
+        "top": 223,
+        "left": 442,
+        "height": 44,
+        "width": 39
+      },
+      {
+        "class": "Truck",
+        "top": 208,
+        "left": 525,
+        "height": 28,
+        "width": 59
+      },
+      {
+        "class": "Truck",
+        "top": 188,
+        "left": 464,
+        "height": 34,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 207,
+        "left": 681,
+        "height": 24,
+        "width": 26
+      },
+      {
+        "class": "Car",
+        "top": 197,
+        "left": 764,
+        "height": 33,
+        "width": 47
+      },
+      {
+        "class": "Car",
+        "top": 382,
+        "left": 987,
+        "height": 35,
+        "width": 44
+      },
+      {
+        "class": "Car",
+        "top": 469,
+        "left": 975,
+        "height": 55,
+        "width": 58
+      },
+      {
+        "class": "Car",
+        "top": 531,
+        "left": 1104,
+        "height": 90,
+        "width": 60
+      },
+      {
+        "class": "Car",
+        "top": 493,
+        "left": 1241,
+        "height": 92,
+        "width": 97
+      },
+      {
+        "class": "Car",
+        "top": 529,
+        "left": 1500,
+        "height": 57,
+        "width": 106
+      },
+      {
+        "class": "Motorbike",
+        "top": 1007,
+        "left": 438,
+        "height": 68,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 276,
+        "left": 1,
+        "height": 125,
+        "width": 162
+      }
+    ]
+  },
+  {
+    "frame_id": 46,
+    "image_name": "frame_20190906150731_x_0000325.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070979110416,
+    "longitude": 10.188414072634963,
+    "altitude_m": 29.69,
+    "linear_vel": [
+      0.0513,
+      0.0399,
+      -0.0186
+    ],
+    "attitude_rad": [
+      0.1499,
+      -0.0217,
+      2.6014
+    ],
+    "object_counts": {
+      "Car": 6,
+      "Motorbike": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 495,
+        "left": 1042,
+        "height": 52,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 499,
+        "left": 1200,
+        "height": 72,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 531,
+        "left": 1426,
+        "height": 43,
+        "width": 100
+      },
+      {
+        "class": "Car",
+        "top": 646,
+        "left": 522,
+        "height": 71,
+        "width": 127
+      },
+      {
+        "class": "Car",
+        "top": 392,
+        "left": 939,
+        "height": 36,
+        "width": 67
+      },
+      {
+        "class": "Car",
+        "top": 301,
+        "left": 3,
+        "height": 51,
+        "width": 127
+      },
+      {
+        "class": "Motorbike",
+        "top": 932,
+        "left": 554,
+        "height": 51,
+        "width": 59
+      }
+    ]
+  },
+  {
+    "frame_id": 47,
+    "image_name": "frame_20190906150731_x_0000330.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098129814185,
+    "longitude": 10.1884142093196,
+    "altitude_m": 29.6,
+    "linear_vel": [
+      0.0143,
+      0.0372,
+      -0.0124
+    ],
+    "attitude_rad": [
+      0.1525,
+      -0.0123,
+      2.6007
+    ],
+    "object_counts": {
+      "Motorbike": 1,
+      "Car": 6
+    },
+    "bboxes": [
+      {
+        "class": "Motorbike",
+        "top": 863,
+        "left": 663,
+        "height": 45,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 534,
+        "left": 1588,
+        "height": 28,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 527,
+        "left": 1353,
+        "height": 41,
+        "width": 109
+      },
+      {
+        "class": "Car",
+        "top": 510,
+        "left": 1132,
+        "height": 41,
+        "width": 127
+      },
+      {
+        "class": "Car",
+        "top": 481,
+        "left": 976,
+        "height": 42,
+        "width": 69
+      },
+      {
+        "class": "Car",
+        "top": 406,
+        "left": 933,
+        "height": 28,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 305,
+        "left": 9,
+        "height": 44,
+        "width": 127
+      }
+    ]
+  },
+  {
+    "frame_id": 48,
+    "image_name": "frame_20190906150731_x_0000335.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098127183016,
+    "longitude": 10.188414659435184,
+    "altitude_m": 29.64,
+    "linear_vel": [
+      0.0086,
+      0.0252,
+      0.0666
+    ],
+    "attitude_rad": [
+      0.1727,
+      -0.0118,
+      2.5995
+    ],
+    "object_counts": {
+      "Car": 6,
+      "Motorbike": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 498,
+        "left": 1428,
+        "height": 127,
+        "width": 183
+      },
+      {
+        "class": "Car",
+        "top": 481,
+        "left": 1265,
+        "height": 113,
+        "width": 153
+      },
+      {
+        "class": "Car",
+        "top": 460,
+        "left": 1030,
+        "height": 104,
+        "width": 186
+      },
+      {
+        "class": "Car",
+        "top": 677,
+        "left": 849,
+        "height": 129,
+        "width": 301
+      },
+      {
+        "class": "Car",
+        "top": 437,
+        "left": 510,
+        "height": 113,
+        "width": 195
+      },
+      {
+        "class": "Car",
+        "top": 286,
+        "left": 21,
+        "height": 85,
+        "width": 186
+      },
+      {
+        "class": "Motorbike",
+        "top": 768,
+        "left": 729,
+        "height": 99,
+        "width": 129
+      }
+    ]
+  },
+  {
+    "frame_id": 49,
+    "image_name": "frame_20190906150731_x_0000340.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709804750855,
+    "longitude": 10.188414381624893,
+    "altitude_m": 29.55,
+    "linear_vel": [
+      0.0425,
+      0.0629,
+      0.0444
+    ],
+    "attitude_rad": [
+      0.1677,
+      -0.0159,
+      2.5994
+    ],
+    "object_counts": {
+      "Motorbike": 1,
+      "Car": 8
+    },
+    "bboxes": [
+      {
+        "class": "Motorbike",
+        "top": 755,
+        "left": 941,
+        "height": 47,
+        "width": 51
+      },
+      {
+        "class": "Car",
+        "top": 708,
+        "left": 1096,
+        "height": 63,
+        "width": 140
+      },
+      {
+        "class": "Car",
+        "top": 522,
+        "left": 1401,
+        "height": 49,
+        "width": 86
+      },
+      {
+        "class": "Car",
+        "top": 520,
+        "left": 1240,
+        "height": 49,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 473,
+        "left": 943,
+        "height": 33,
+        "width": 76
+      },
+      {
+        "class": "Car",
+        "top": 416,
+        "left": 929,
+        "height": 20,
+        "width": 55
+      },
+      {
+        "class": "Car",
+        "top": 471,
+        "left": 389,
+        "height": 43,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 318,
+        "left": 66,
+        "height": 34,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 305,
+        "left": 3,
+        "height": 41,
+        "width": 65
+      }
+    ]
+  },
+  {
+    "frame_id": 50,
+    "image_name": "frame_20190906150731_x_0000345.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098135495805,
+    "longitude": 10.1884144536989,
+    "altitude_m": 29.48,
+    "linear_vel": [
+      0.0217,
+      0.037,
+      0.1288
+    ],
+    "attitude_rad": [
+      0.1615,
+      -0.0174,
+      2.5991
+    ],
+    "object_counts": {
+      "Car": 6,
+      "Truck": 1,
+      "Motorbike": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 468,
+        "left": 240,
+        "height": 50,
+        "width": 114
+      },
+      {
+        "class": "Car",
+        "top": 480,
+        "left": 568,
+        "height": 25,
+        "width": 104
+      },
+      {
+        "class": "Car",
+        "top": 514,
+        "left": 1159,
+        "height": 50,
+        "width": 105
+      },
+      {
+        "class": "Truck",
+        "top": 707,
+        "left": 1323,
+        "height": 93,
+        "width": 184
+      },
+      {
+        "class": "Car",
+        "top": 518,
+        "left": 1344,
+        "height": 84,
+        "width": 125
+      },
+      {
+        "class": "Motorbike",
+        "top": 732,
+        "left": 1109,
+        "height": 55,
+        "width": 100
+      },
+      {
+        "class": "Car",
+        "top": 411,
+        "left": 926,
+        "height": 49,
+        "width": 69
+      },
+      {
+        "class": "Car",
+        "top": 299,
+        "left": 22,
+        "height": 73,
+        "width": 128
+      }
+    ]
+  },
+  {
+    "frame_id": 51,
+    "image_name": "frame_20190906150731_x_0000350.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207097895874874,
+    "longitude": 10.18841410970512,
+    "altitude_m": 29.41,
+    "linear_vel": [
+      0.0227,
+      0.1021,
+      0.0232
+    ],
+    "attitude_rad": [
+      0.1665,
+      0.004,
+      2.5988
+    ],
+    "object_counts": {
+      "Car": 7,
+      "Motorbike": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 454,
+        "left": 80,
+        "height": 53,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 465,
+        "left": 420,
+        "height": 48,
+        "width": 64
+      },
+      {
+        "class": "Car",
+        "top": 404,
+        "left": 917,
+        "height": 50,
+        "width": 67
+      },
+      {
+        "class": "Car",
+        "top": 473,
+        "left": 1063,
+        "height": 64,
+        "width": 67
+      },
+      {
+        "class": "Motorbike",
+        "top": 696,
+        "left": 1313,
+        "height": 69,
+        "width": 77
+      },
+      {
+        "class": "Car",
+        "top": 698,
+        "left": 1571,
+        "height": 107,
+        "width": 173
+      },
+      {
+        "class": "Car",
+        "top": 505,
+        "left": 1257,
+        "height": 66,
+        "width": 123
+      },
+      {
+        "class": "Car",
+        "top": 287,
+        "left": 1093,
+        "height": 43,
+        "width": 45
+      }
+    ]
+  },
+  {
+    "frame_id": 52,
+    "image_name": "frame_20190906150731_x_0000355.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709787800512,
+    "longitude": 10.188415127931645,
+    "altitude_m": 29.3,
+    "linear_vel": [
+      0.0238,
+      0.0096,
+      -0.0723
+    ],
+    "attitude_rad": [
+      0.1924,
+      0.002,
+      2.5993
+    ],
+    "object_counts": {
+      "Car": 9,
+      "Motorbike": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 739,
+        "left": 1889,
+        "height": 44,
+        "width": 31
+      },
+      {
+        "class": "Car",
+        "top": 523,
+        "left": 1440,
+        "height": 38,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 502,
+        "left": 1194,
+        "height": 50,
+        "width": 85
+      },
+      {
+        "class": "Car",
+        "top": 467,
+        "left": 980,
+        "height": 35,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 408,
+        "left": 935,
+        "height": 41,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 317,
+        "left": 1074,
+        "height": 32,
+        "width": 33
+      },
+      {
+        "class": "Car",
+        "top": 473,
+        "left": 566,
+        "height": 33,
+        "width": 64
+      },
+      {
+        "class": "Car",
+        "top": 465,
+        "left": 257,
+        "height": 39,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 933,
+        "left": 499,
+        "height": 115,
+        "width": 161
+      },
+      {
+        "class": "Motorbike",
+        "top": 715,
+        "left": 1549,
+        "height": 65,
+        "width": 76
+      }
+    ]
+  },
+  {
+    "frame_id": 53,
+    "image_name": "frame_20190906150731_x_0000360.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709823761841,
+    "longitude": 10.188414743876189,
+    "altitude_m": 29.39,
+    "linear_vel": [
+      0.0211,
+      0.0538,
+      -0.0967
+    ],
+    "attitude_rad": [
+      0.1944,
+      0.0051,
+      2.6008
+    ],
+    "object_counts": {
+      "Car": 8
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 519,
+        "left": 1312,
+        "height": 50,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 482,
+        "left": 1091,
+        "height": 63,
+        "width": 101
+      },
+      {
+        "class": "Car",
+        "top": 331,
+        "left": 1038,
+        "height": 40,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 402,
+        "left": 933,
+        "height": 49,
+        "width": 50
+      },
+      {
+        "class": "Car",
+        "top": 851,
+        "left": 614,
+        "height": 81,
+        "width": 128
+      },
+      {
+        "class": "Car",
+        "top": 470,
+        "left": 392,
+        "height": 50,
+        "width": 100
+      },
+      {
+        "class": "Car",
+        "top": 460,
+        "left": 52,
+        "height": 52,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 305,
+        "left": 12,
+        "height": 57,
+        "width": 178
+      }
+    ]
+  },
+  {
+    "frame_id": 54,
+    "image_name": "frame_20190906150731_x_0000365.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709816753366,
+    "longitude": 10.188414430013474,
+    "altitude_m": 29.55,
+    "linear_vel": [
+      0.0249,
+      0.0456,
+      -0.0245
+    ],
+    "attitude_rad": [
+      0.2,
+      -0.0028,
+      2.5991
+    ],
+    "object_counts": {
+      "Car": 6
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 503,
+        "left": 1185,
+        "height": 58,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 786,
+        "left": 707,
+        "height": 122,
+        "width": 149
+      },
+      {
+        "class": "Car",
+        "top": 355,
+        "left": 1016,
+        "height": 45,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 461,
+        "left": 1001,
+        "height": 67,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 405,
+        "left": 926,
+        "height": 44,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 454,
+        "left": 204,
+        "height": 55,
+        "width": 73
+      }
+    ]
+  },
+  {
+    "frame_id": 55,
+    "image_name": "frame_20190906150731_x_0000370.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098296441806,
+    "longitude": 10.188413827638854,
+    "altitude_m": 29.59,
+    "linear_vel": [
+      0.0335,
+      -0.016,
+      -0.0305
+    ],
+    "attitude_rad": [
+      0.1563,
+      -0.0057,
+      2.5965
+    ],
+    "object_counts": {
+      "Car": 6
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 734,
+        "left": 854,
+        "height": 96,
+        "width": 114
+      },
+      {
+        "class": "Car",
+        "top": 477,
+        "left": 1075,
+        "height": 66,
+        "width": 78
+      },
+      {
+        "class": "Car",
+        "top": 466,
+        "left": 547,
+        "height": 52,
+        "width": 91
+      },
+      {
+        "class": "Car",
+        "top": 438,
+        "left": 10,
+        "height": 83,
+        "width": 88
+      },
+      {
+        "class": "Car",
+        "top": 399,
+        "left": 929,
+        "height": 55,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 355,
+        "left": 990,
+        "height": 58,
+        "width": 44
+      }
+    ]
+  },
+  {
+    "frame_id": 56,
+    "image_name": "frame_20190906150731_x_0000375.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207098301953344,
+    "longitude": 10.188413833282647,
+    "altitude_m": 29.52,
+    "linear_vel": [
+      0.0248,
+      0.012,
+      1.1698
+    ],
+    "attitude_rad": [
+      0.1453,
+      -0.0206,
+      2.5978
+    ],
+    "object_counts": {
+      "Car": 6,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 678,
+        "left": 979,
+        "height": 96,
+        "width": 119
+      },
+      {
+        "class": "Car",
+        "top": 449,
+        "left": 389,
+        "height": 54,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 314,
+        "left": 61,
+        "height": 36,
+        "width": 144
+      },
+      {
+        "class": "Van",
+        "top": 517,
+        "left": 1462,
+        "height": 44,
+        "width": 66
+      },
+      {
+        "class": "Car",
+        "top": 404,
+        "left": 931,
+        "height": 34,
+        "width": 55
+      },
+      {
+        "class": "Car",
+        "top": 373,
+        "left": 974,
+        "height": 43,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 459,
+        "left": 968,
+        "height": 43,
+        "width": 66
+      }
+    ]
+  },
+  {
+    "frame_id": 57,
+    "image_name": "frame_20190906150731_x_0000380.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709811849644,
+    "longitude": 10.188414637569343,
+    "altitude_m": 28.98,
+    "linear_vel": [
+      0.0185,
+      0.0313,
+      0.2898
+    ],
+    "attitude_rad": [
+      0.1526,
+      0.0071,
+      2.5935
+    ],
+    "object_counts": {
+      "Car": 7
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 596,
+        "left": 1077,
+        "height": 112,
+        "width": 122
+      },
+      {
+        "class": "Car",
+        "top": 334,
+        "left": 964,
+        "height": 70,
+        "width": 89
+      },
+      {
+        "class": "Car",
+        "top": 367,
+        "left": 897,
+        "height": 98,
+        "width": 122
+      },
+      {
+        "class": "Car",
+        "top": 480,
+        "left": 1366,
+        "height": 79,
+        "width": 89
+      },
+      {
+        "class": "Car",
+        "top": 425,
+        "left": 196,
+        "height": 67,
+        "width": 113
+      },
+      {
+        "class": "Car",
+        "top": 428,
+        "left": 22,
+        "height": 92,
+        "width": 103
+      },
+      {
+        "class": "Car",
+        "top": 249,
+        "left": 25,
+        "height": 109,
+        "width": 228
+      }
+    ]
+  },
+  {
+    "frame_id": 58,
+    "image_name": "frame_20190906150731_x_0000385.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709828611722,
+    "longitude": 10.18841479229561,
+    "altitude_m": 28.36,
+    "linear_vel": [
+      -0.02,
+      -0.0115,
+      -0.1203
+    ],
+    "attitude_rad": [
+      0.1491,
+      -0.0001,
+      2.5997
+    ],
+    "object_counts": {
+      "Car": 6,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 995,
+        "left": 373,
+        "height": 85,
+        "width": 149
+      },
+      {
+        "class": "Car",
+        "top": 503,
+        "left": 1335,
+        "height": 35,
+        "width": 43
+      },
+      {
+        "class": "Car",
+        "top": 566,
+        "left": 1141,
+        "height": 57,
+        "width": 39
+      },
+      {
+        "class": "Car",
+        "top": 368,
+        "left": 932,
+        "height": 62,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 453,
+        "left": 517,
+        "height": 45,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 451,
+        "left": 34,
+        "height": 32,
+        "width": 75
+      },
+      {
+        "class": "Van",
+        "top": 477,
+        "left": 123,
+        "height": 58,
+        "width": 93
+      }
+    ]
+  },
+  {
+    "frame_id": 59,
+    "image_name": "frame_20190906150731_x_0000390.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709812503298,
+    "longitude": 10.188415387330217,
+    "altitude_m": 28.33,
+    "linear_vel": [
+      0.0448,
+      0.0413,
+      -0.0952
+    ],
+    "attitude_rad": [
+      0.191,
+      -0.0118,
+      2.6016
+    ],
+    "object_counts": {
+      "Car": 12,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 805,
+        "left": 505,
+        "height": 219,
+        "width": 197
+      },
+      {
+        "class": "Car",
+        "top": 508,
+        "left": 1541,
+        "height": 70,
+        "width": 136
+      },
+      {
+        "class": "Car",
+        "top": 517,
+        "left": 1128,
+        "height": 72,
+        "width": 95
+      },
+      {
+        "class": "Van",
+        "top": 496,
+        "left": 1293,
+        "height": 56,
+        "width": 102
+      },
+      {
+        "class": "Car",
+        "top": 403,
+        "left": 932,
+        "height": 44,
+        "width": 65
+      },
+      {
+        "class": "Car",
+        "top": 377,
+        "left": 960,
+        "height": 43,
+        "width": 56
+      },
+      {
+        "class": "Car",
+        "top": 429,
+        "left": 568,
+        "height": 100,
+        "width": 107
+      },
+      {
+        "class": "Car",
+        "top": 236,
+        "left": 1127,
+        "height": 64,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 427,
+        "left": 323,
+        "height": 111,
+        "width": 167
+      },
+      {
+        "class": "Van",
+        "top": 483,
+        "left": 190,
+        "height": 87,
+        "width": 109
+      },
+      {
+        "class": "Car",
+        "top": 298,
+        "left": 84,
+        "height": 58,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 294,
+        "left": 57,
+        "height": 74,
+        "width": 59
+      },
+      {
+        "class": "Car",
+        "top": 278,
+        "left": 18,
+        "height": 94,
+        "width": 63
+      },
+      {
+        "class": "Car",
+        "top": 307,
+        "left": 176,
+        "height": 55,
+        "width": 67
+      }
+    ]
+  },
+  {
+    "frame_id": 60,
+    "image_name": "frame_20190906150731_x_0000395.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20709766648576,
+    "longitude": 10.188415249720368,
+    "altitude_m": 28.49,
+    "linear_vel": [
+      -0.9068,
+      0.3995,
+      0.0705
+    ],
+    "attitude_rad": [
+      0.1524,
+      -0.2914,
+      2.6082
+    ],
+    "object_counts": {
+      "Car": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 789,
+        "left": 698,
+        "height": 82,
+        "width": 103
+      }
+    ]
+  },
+  {
+    "frame_id": 61,
+    "image_name": "frame_20190906150731_x_0000400.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20708596750534,
+    "longitude": 10.18842223189357,
+    "altitude_m": 28.53,
+    "linear_vel": [
+      -2.1697,
+      0.7386,
+      -0.0207
+    ],
+    "attitude_rad": [
+      0.1104,
+      -0.1477,
+      2.6166
+    ],
+    "object_counts": {
+      "Car": 11,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 465,
+        "left": 1077,
+        "height": 58,
+        "width": 59
+      },
+      {
+        "class": "Car",
+        "top": 770,
+        "left": 811,
+        "height": 66,
+        "width": 146
+      },
+      {
+        "class": "Van",
+        "top": 518,
+        "left": 1398,
+        "height": 60,
+        "width": 115
+      },
+      {
+        "class": "Car",
+        "top": 495,
+        "left": 1215,
+        "height": 51,
+        "width": 54
+      },
+      {
+        "class": "Car",
+        "top": 440,
+        "left": 46,
+        "height": 70,
+        "width": 67
+      },
+      {
+        "class": "Car",
+        "top": 462,
+        "left": 263,
+        "height": 48,
+        "width": 84
+      },
+      {
+        "class": "Van",
+        "top": 524,
+        "left": 302,
+        "height": 71,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 327,
+        "left": 268,
+        "height": 34,
+        "width": 46
+      },
+      {
+        "class": "Car",
+        "top": 307,
+        "left": 57,
+        "height": 39,
+        "width": 66
+      },
+      {
+        "class": "Car",
+        "top": 410,
+        "left": 916,
+        "height": 55,
+        "width": 39
+      },
+      {
+        "class": "Car",
+        "top": 378,
+        "left": 959,
+        "height": 62,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 295,
+        "left": 1099,
+        "height": 44,
+        "width": 29
+      },
+      {
+        "class": "Car",
+        "top": 932,
+        "left": 478,
+        "height": 99,
+        "width": 187
+      }
+    ]
+  },
+  {
+    "frame_id": 62,
+    "image_name": "frame_20190906150731_x_0000405.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207068583871084,
+    "longitude": 10.188431394822034,
+    "altitude_m": 28.63,
+    "linear_vel": [
+      -0.3788,
+      0.2617,
+      0.2158
+    ],
+    "attitude_rad": [
+      0.0467,
+      0.2111,
+      2.6053
+    ],
+    "object_counts": {
+      "Car": 8,
+      "Van": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 736,
+        "left": 976,
+        "height": 76,
+        "width": 137
+      },
+      {
+        "class": "Car",
+        "top": 842,
+        "left": 678,
+        "height": 88,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 509,
+        "left": 1332,
+        "height": 75,
+        "width": 125
+      },
+      {
+        "class": "Van",
+        "top": 554,
+        "left": 333,
+        "height": 75,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 431,
+        "left": 1069,
+        "height": 55,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 396,
+        "left": 952,
+        "height": 38,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 317,
+        "left": 1069,
+        "height": 37,
+        "width": 39
+      },
+      {
+        "class": "Truck",
+        "top": 486,
+        "left": 1166,
+        "height": 46,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 454,
+        "left": 94,
+        "height": 61,
+        "width": 76
+      },
+      {
+        "class": "Car",
+        "top": 475,
+        "left": 0,
+        "height": 43,
+        "width": 61
+      }
+    ]
+  },
+  {
+    "frame_id": 63,
+    "image_name": "frame_20190906150731_x_0000410.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207066633103175,
+    "longitude": 10.188436130534509,
+    "altitude_m": 28.45,
+    "linear_vel": [
+      -0.0172,
+      -0.017,
+      0.1215
+    ],
+    "attitude_rad": [
+      0.1198,
+      -0.0056,
+      2.61
+    ],
+    "object_counts": {
+      "Car": 12,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 764,
+        "left": 863,
+        "height": 68,
+        "width": 127
+      },
+      {
+        "class": "Car",
+        "top": 693,
+        "left": 1171,
+        "height": 84,
+        "width": 128
+      },
+      {
+        "class": "Van",
+        "top": 508,
+        "left": 1308,
+        "height": 52,
+        "width": 128
+      },
+      {
+        "class": "Car",
+        "top": 390,
+        "left": 1068,
+        "height": 47,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 336,
+        "left": 1044,
+        "height": 19,
+        "width": 23
+      },
+      {
+        "class": "Car",
+        "top": 393,
+        "left": 926,
+        "height": 32,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 456,
+        "left": 1113,
+        "height": 37,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 217,
+        "left": 1138,
+        "height": 25,
+        "width": 37
+      },
+      {
+        "class": "Car",
+        "top": 325,
+        "left": 368,
+        "height": 39,
+        "width": 68
+      },
+      {
+        "class": "Van",
+        "top": 585,
+        "left": 371,
+        "height": 68,
+        "width": 97
+      },
+      {
+        "class": "Car",
+        "top": 471,
+        "left": 56,
+        "height": 80,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 302,
+        "left": 25,
+        "height": 36,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 298,
+        "left": 9,
+        "height": 35,
+        "width": 59
+      },
+      {
+        "class": "Car",
+        "top": 289,
+        "left": 3,
+        "height": 41,
+        "width": 29
+      }
+    ]
+  },
+  {
+    "frame_id": 64,
+    "image_name": "frame_20190906150731_x_0000415.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706671960703,
+    "longitude": 10.188435211012672,
+    "altitude_m": 28.47,
+    "linear_vel": [
+      0.0652,
+      0.0238,
+      -0.0271
+    ],
+    "attitude_rad": [
+      0.1017,
+      -0.0491,
+      2.606
+    ],
+    "object_counts": {
+      "Van": 4,
+      "Car": 10
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 447,
+        "left": 1286,
+        "height": 65,
+        "width": 124
+      },
+      {
+        "class": "Car",
+        "top": 642,
+        "left": 1370,
+        "height": 83,
+        "width": 153
+      },
+      {
+        "class": "Car",
+        "top": 669,
+        "left": 1069,
+        "height": 61,
+        "width": 108
+      },
+      {
+        "class": "Car",
+        "top": 306,
+        "left": 1081,
+        "height": 43,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 377,
+        "left": 1042,
+        "height": 47,
+        "width": 58
+      },
+      {
+        "class": "Van",
+        "top": 330,
+        "left": 921,
+        "height": 52,
+        "width": 64
+      },
+      {
+        "class": "Car",
+        "top": 292,
+        "left": 1003,
+        "height": 33,
+        "width": 47
+      },
+      {
+        "class": "Van",
+        "top": 559,
+        "left": 440,
+        "height": 91,
+        "width": 112
+      },
+      {
+        "class": "Van",
+        "top": 446,
+        "left": 172,
+        "height": 55,
+        "width": 78
+      },
+      {
+        "class": "Car",
+        "top": 422,
+        "left": 0,
+        "height": 54,
+        "width": 34
+      },
+      {
+        "class": "Car",
+        "top": 278,
+        "left": 450,
+        "height": 49,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 237,
+        "left": 40,
+        "height": 49,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 240,
+        "left": 9,
+        "height": 33,
+        "width": 31
+      },
+      {
+        "class": "Car",
+        "top": 192,
+        "left": 1131,
+        "height": 32,
+        "width": 36
+      }
+    ]
+  },
+  {
+    "frame_id": 65,
+    "image_name": "frame_20190906150731_x_0000420.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706704894597,
+    "longitude": 10.188435183934805,
+    "altitude_m": 28.39,
+    "linear_vel": [
+      0.0091,
+      -0.0682,
+      -0.0742
+    ],
+    "attitude_rad": [
+      0.1295,
+      -0.0651,
+      2.6109
+    ],
+    "object_counts": {
+      "Van": 2,
+      "Car": 8
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 606,
+        "left": 547,
+        "height": 104,
+        "width": 147
+      },
+      {
+        "class": "Car",
+        "top": 647,
+        "left": 1288,
+        "height": 86,
+        "width": 113
+      },
+      {
+        "class": "Car",
+        "top": 652,
+        "left": 1614,
+        "height": 98,
+        "width": 150
+      },
+      {
+        "class": "Van",
+        "top": 445,
+        "left": 1265,
+        "height": 63,
+        "width": 110
+      },
+      {
+        "class": "Car",
+        "top": 293,
+        "left": 902,
+        "height": 97,
+        "width": 126
+      },
+      {
+        "class": "Car",
+        "top": 196,
+        "left": 1076,
+        "height": 171,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 282,
+        "left": 559,
+        "height": 45,
+        "width": 43
+      },
+      {
+        "class": "Car",
+        "top": 415,
+        "left": 74,
+        "height": 151,
+        "width": 269
+      },
+      {
+        "class": "Car",
+        "top": 230,
+        "left": 15,
+        "height": 73,
+        "width": 78
+      },
+      {
+        "class": "Car",
+        "top": 415,
+        "left": 564,
+        "height": 92,
+        "width": 140
+      }
+    ]
+  },
+  {
+    "frame_id": 66,
+    "image_name": "frame_20190906150731_x_0000425.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207067248518214,
+    "longitude": 10.188433532863348,
+    "altitude_m": 28.08,
+    "linear_vel": [
+      0.0491,
+      -0.034,
+      1.4007
+    ],
+    "attitude_rad": [
+      0.0616,
+      -0.0722,
+      2.6094
+    ],
+    "object_counts": {
+      "Van": 4,
+      "Car": 8
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 604,
+        "left": 663,
+        "height": 123,
+        "width": 165
+      },
+      {
+        "class": "Van",
+        "top": 414,
+        "left": 1193,
+        "height": 108,
+        "width": 148
+      },
+      {
+        "class": "Car",
+        "top": 460,
+        "left": 514,
+        "height": 74,
+        "width": 87
+      },
+      {
+        "class": "Car",
+        "top": 463,
+        "left": 304,
+        "height": 69,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 436,
+        "left": 137,
+        "height": 56,
+        "width": 101
+      },
+      {
+        "class": "Van",
+        "top": 277,
+        "left": 629,
+        "height": 47,
+        "width": 66
+      },
+      {
+        "class": "Van",
+        "top": 324,
+        "left": 917,
+        "height": 56,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 298,
+        "left": 986,
+        "height": 55,
+        "width": 48
+      },
+      {
+        "class": "Car",
+        "top": 236,
+        "left": 1083,
+        "height": 39,
+        "width": 41
+      },
+      {
+        "class": "Car",
+        "top": 251,
+        "left": 1137,
+        "height": 41,
+        "width": 36
+      },
+      {
+        "class": "Car",
+        "top": 644,
+        "left": 1553,
+        "height": 85,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 229,
+        "left": 0,
+        "height": 43,
+        "width": 119
+      }
+    ]
+  },
+  {
+    "frame_id": 67,
+    "image_name": "frame_20190906150731_x_0000430.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207067190179586,
+    "longitude": 10.188432697705416,
+    "altitude_m": 27.46,
+    "linear_vel": [
+      -0.1002,
+      0.1198,
+      0.7384
+    ],
+    "attitude_rad": [
+      0.0689,
+      -0.0579,
+      2.6032
+    ],
+    "object_counts": {
+      "Car": 7,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 650,
+        "left": 1867,
+        "height": 103,
+        "width": 48
+      },
+      {
+        "class": "Car",
+        "top": 510,
+        "left": 481,
+        "height": 95,
+        "width": 90
+      },
+      {
+        "class": "Car",
+        "top": 465,
+        "left": 357,
+        "height": 65,
+        "width": 99
+      },
+      {
+        "class": "Car",
+        "top": 427,
+        "left": 192,
+        "height": 66,
+        "width": 103
+      },
+      {
+        "class": "Car",
+        "top": 320,
+        "left": 933,
+        "height": 66,
+        "width": 58
+      },
+      {
+        "class": "Car",
+        "top": 300,
+        "left": 976,
+        "height": 50,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 243,
+        "left": 1063,
+        "height": 60,
+        "width": 47
+      },
+      {
+        "class": "Van",
+        "top": 396,
+        "left": 1129,
+        "height": 84,
+        "width": 124
+      },
+      {
+        "class": "Van",
+        "top": 605,
+        "left": 836,
+        "height": 95,
+        "width": 145
+      }
+    ]
+  },
+  {
+    "frame_id": 68,
+    "image_name": "frame_20190906150731_x_0000435.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207066620104676,
+    "longitude": 10.188432904582795,
+    "altitude_m": 27.36,
+    "linear_vel": [
+      -0.0287,
+      0.1004,
+      0.3456
+    ],
+    "attitude_rad": [
+      0.1041,
+      0.0037,
+      2.6006
+    ],
+    "object_counts": {
+      "Van": 2,
+      "Car": 7
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 604,
+        "left": 1007,
+        "height": 91,
+        "width": 167
+      },
+      {
+        "class": "Van",
+        "top": 381,
+        "left": 1064,
+        "height": 72,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 555,
+        "left": 492,
+        "height": 74,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 486,
+        "left": 403,
+        "height": 71,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 447,
+        "left": 233,
+        "height": 49,
+        "width": 91
+      },
+      {
+        "class": "Car",
+        "top": 256,
+        "left": 1034,
+        "height": 44,
+        "width": 46
+      },
+      {
+        "class": "Car",
+        "top": 301,
+        "left": 973,
+        "height": 40,
+        "width": 35
+      },
+      {
+        "class": "Car",
+        "top": 316,
+        "left": 928,
+        "height": 51,
+        "width": 47
+      },
+      {
+        "class": "Car",
+        "top": 219,
+        "left": 0,
+        "height": 48,
+        "width": 98
+      }
+    ]
+  },
+  {
+    "frame_id": 69,
+    "image_name": "frame_20190906150731_x_0000440.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706640594777,
+    "longitude": 10.18843318661822,
+    "altitude_m": 27.15,
+    "linear_vel": [
+      0.015,
+      0.0494,
+      0.3415
+    ],
+    "attitude_rad": [
+      0.1041,
+      -0.001,
+      2.5995
+    ],
+    "object_counts": {
+      "Van": 3,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 596,
+        "left": 1223,
+        "height": 97,
+        "width": 219
+      },
+      {
+        "class": "Car",
+        "top": 507,
+        "left": 427,
+        "height": 178,
+        "width": 353
+      },
+      {
+        "class": "Car",
+        "top": 407,
+        "left": 226,
+        "height": 108,
+        "width": 156
+      },
+      {
+        "class": "Van",
+        "top": 348,
+        "left": 14,
+        "height": 137,
+        "width": 133
+      },
+      {
+        "class": "Van",
+        "top": 344,
+        "left": 966,
+        "height": 96,
+        "width": 179
+      },
+      {
+        "class": "Car",
+        "top": 233,
+        "left": 921,
+        "height": 92,
+        "width": 179
+      }
+    ]
+  },
+  {
+    "frame_id": 70,
+    "image_name": "frame_20190906150731_x_0000445.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706645864753,
+    "longitude": 10.18843389480624,
+    "altitude_m": 26.6,
+    "linear_vel": [
+      -0.0513,
+      -0.0016,
+      0.023
+    ],
+    "attitude_rad": [
+      0.108,
+      0.0097,
+      2.6017
+    ],
+    "object_counts": {
+      "Trailer": 1,
+      "Truck": 1,
+      "Car": 10,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Trailer",
+        "top": 845,
+        "left": 6,
+        "height": 228,
+        "width": 420
+      },
+      {
+        "class": "Truck",
+        "top": 821,
+        "left": 429,
+        "height": 160,
+        "width": 154
+      },
+      {
+        "class": "Car",
+        "top": 603,
+        "left": 719,
+        "height": 92,
+        "width": 147
+      },
+      {
+        "class": "Car",
+        "top": 515,
+        "left": 484,
+        "height": 126,
+        "width": 123
+      },
+      {
+        "class": "Car",
+        "top": 447,
+        "left": 300,
+        "height": 75,
+        "width": 102
+      },
+      {
+        "class": "Car",
+        "top": 362,
+        "left": 105,
+        "height": 119,
+        "width": 103
+      },
+      {
+        "class": "Car",
+        "top": 355,
+        "left": 385,
+        "height": 78,
+        "width": 99
+      },
+      {
+        "class": "Van",
+        "top": 559,
+        "left": 1428,
+        "height": 170,
+        "width": 222
+      },
+      {
+        "class": "Car",
+        "top": 317,
+        "left": 913,
+        "height": 55,
+        "width": 69
+      },
+      {
+        "class": "Car",
+        "top": 263,
+        "left": 961,
+        "height": 75,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 263,
+        "left": 1006,
+        "height": 48,
+        "width": 58
+      },
+      {
+        "class": "Car",
+        "top": 245,
+        "left": 867,
+        "height": 34,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 188,
+        "left": 27,
+        "height": 88,
+        "width": 65
+      }
+    ]
+  },
+  {
+    "frame_id": 71,
+    "image_name": "frame_20190906150731_x_0000450.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207066186512165,
+    "longitude": 10.188433199725388,
+    "altitude_m": 26.34,
+    "linear_vel": [
+      0.0443,
+      -0.0506,
+      -0.296
+    ],
+    "attitude_rad": [
+      0.1017,
+      -0.0044,
+      2.6039
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 6,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 703,
+        "left": 161,
+        "height": 377,
+        "width": 499
+      },
+      {
+        "class": "Car",
+        "top": 615,
+        "left": 1670,
+        "height": 107,
+        "width": 202
+      },
+      {
+        "class": "Car",
+        "top": 611,
+        "left": 935,
+        "height": 73,
+        "width": 145
+      },
+      {
+        "class": "Car",
+        "top": 558,
+        "left": 581,
+        "height": 122,
+        "width": 182
+      },
+      {
+        "class": "Car",
+        "top": 470,
+        "left": 390,
+        "height": 134,
+        "width": 251
+      },
+      {
+        "class": "Car",
+        "top": 279,
+        "left": 916,
+        "height": 160,
+        "width": 168
+      },
+      {
+        "class": "Car",
+        "top": 237,
+        "left": 908,
+        "height": 50,
+        "width": 69
+      },
+      {
+        "class": "Van",
+        "top": 416,
+        "left": 161,
+        "height": 77,
+        "width": 145
+      }
+    ]
+  },
+  {
+    "frame_id": 72,
+    "image_name": "frame_20190906150731_x_0000455.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706648007887,
+    "longitude": 10.188432737736251,
+    "altitude_m": 26.76,
+    "linear_vel": [
+      0.0439,
+      0.0361,
+      -0.0786
+    ],
+    "attitude_rad": [
+      0.1018,
+      -0.0139,
+      2.6018
+    ],
+    "object_counts": {
+      "Car": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 627,
+        "left": 758,
+        "height": 72,
+        "width": 117
+      }
+    ]
+  },
+  {
+    "frame_id": 73,
+    "image_name": "frame_20190906150731_x_0000460.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706654007641,
+    "longitude": 10.188432090643056,
+    "altitude_m": 26.93,
+    "linear_vel": [
+      0.0059,
+      -0.004,
+      -0.0662
+    ],
+    "attitude_rad": [
+      0.0944,
+      0.0045,
+      2.6045
+    ],
+    "object_counts": {
+      "Car": 2,
+      "Van": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 565,
+        "left": 922,
+        "height": 86,
+        "width": 137
+      },
+      {
+        "class": "Car",
+        "top": 578,
+        "left": 1333,
+        "height": 80,
+        "width": 184
+      },
+      {
+        "class": "Van",
+        "top": 392,
+        "left": 329,
+        "height": 86,
+        "width": 133
+      },
+      {
+        "class": "Truck",
+        "top": 705,
+        "left": 128,
+        "height": 362,
+        "width": 552
+      }
+    ]
+  },
+  {
+    "frame_id": 74,
+    "image_name": "frame_20190906150731_x_0000465.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706666244347,
+    "longitude": 10.188432033588322,
+    "altitude_m": 27.07,
+    "linear_vel": [
+      0.0857,
+      0.0629,
+      0.0029
+    ],
+    "attitude_rad": [
+      0.1277,
+      -0.014,
+      2.6008
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 9,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 658,
+        "left": 23,
+        "height": 419,
+        "width": 669
+      },
+      {
+        "class": "Car",
+        "top": 549,
+        "left": 671,
+        "height": 74,
+        "width": 150
+      },
+      {
+        "class": "Car",
+        "top": 435,
+        "left": 428,
+        "height": 94,
+        "width": 102
+      },
+      {
+        "class": "Car",
+        "top": 573,
+        "left": 1129,
+        "height": 64,
+        "width": 123
+      },
+      {
+        "class": "Car",
+        "top": 588,
+        "left": 1595,
+        "height": 76,
+        "width": 159
+      },
+      {
+        "class": "Car",
+        "top": 376,
+        "left": 1349,
+        "height": 56,
+        "width": 61
+      },
+      {
+        "class": "Car",
+        "top": 268,
+        "left": 906,
+        "height": 50,
+        "width": 70
+      },
+      {
+        "class": "Car",
+        "top": 224,
+        "left": 988,
+        "height": 53,
+        "width": 67
+      },
+      {
+        "class": "Van",
+        "top": 365,
+        "left": 1581,
+        "height": 76,
+        "width": 137
+      },
+      {
+        "class": "Van",
+        "top": 362,
+        "left": 560,
+        "height": 73,
+        "width": 126
+      },
+      {
+        "class": "Car",
+        "top": 153,
+        "left": 14,
+        "height": 38,
+        "width": 73
+      },
+      {
+        "class": "Car",
+        "top": 144,
+        "left": 8,
+        "height": 45,
+        "width": 15
+      }
+    ]
+  },
+  {
+    "frame_id": 75,
+    "image_name": "frame_20190906150731_x_0000470.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706710616774,
+    "longitude": 10.18843261471391,
+    "altitude_m": 27.08,
+    "linear_vel": [
+      -0.0715,
+      0.0029,
+      0.1854
+    ],
+    "attitude_rad": [
+      0.1312,
+      -0.0217,
+      2.5986
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Van": 3,
+      "Car": 7
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 654,
+        "left": 131,
+        "height": 426,
+        "width": 537
+      },
+      {
+        "class": "Van",
+        "top": 343,
+        "left": 1476,
+        "height": 126,
+        "width": 169
+      },
+      {
+        "class": "Car",
+        "top": 535,
+        "left": 1337,
+        "height": 112,
+        "width": 109
+      },
+      {
+        "class": "Car",
+        "top": 356,
+        "left": 1294,
+        "height": 93,
+        "width": 109
+      },
+      {
+        "class": "Car",
+        "top": 545,
+        "left": 877,
+        "height": 115,
+        "width": 202
+      },
+      {
+        "class": "Car",
+        "top": 307,
+        "left": 0,
+        "height": 112,
+        "width": 208
+      },
+      {
+        "class": "Car",
+        "top": 221,
+        "left": 963,
+        "height": 79,
+        "width": 76
+      },
+      {
+        "class": "Car",
+        "top": 148,
+        "left": 943,
+        "height": 59,
+        "width": 126
+      },
+      {
+        "class": "Car",
+        "top": 138,
+        "left": 33,
+        "height": 63,
+        "width": 66
+      },
+      {
+        "class": "Van",
+        "top": 366,
+        "left": 496,
+        "height": 96,
+        "width": 126
+      },
+      {
+        "class": "Van",
+        "top": 498,
+        "left": 473,
+        "height": 63,
+        "width": 218
+      }
+    ]
+  },
+  {
+    "frame_id": 76,
+    "image_name": "frame_20190906150731_x_0000475.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706666826787,
+    "longitude": 10.188433162747753,
+    "altitude_m": 26.87,
+    "linear_vel": [
+      -0.0199,
+      0.0457,
+      0.0233
+    ],
+    "attitude_rad": [
+      0.1362,
+      0.0255,
+      2.601
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 7,
+      "Van": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 665,
+        "left": 103,
+        "height": 396,
+        "width": 703
+      },
+      {
+        "class": "Car",
+        "top": 561,
+        "left": 1140,
+        "height": 90,
+        "width": 135
+      },
+      {
+        "class": "Van",
+        "top": 353,
+        "left": 1465,
+        "height": 81,
+        "width": 104
+      },
+      {
+        "class": "Van",
+        "top": 499,
+        "left": 660,
+        "height": 94,
+        "width": 138
+      },
+      {
+        "class": "Van",
+        "top": 409,
+        "left": 522,
+        "height": 85,
+        "width": 70
+      },
+      {
+        "class": "Car",
+        "top": 355,
+        "left": 1290,
+        "height": 57,
+        "width": 62
+      },
+      {
+        "class": "Car",
+        "top": 556,
+        "left": 1561,
+        "height": 62,
+        "width": 113
+      },
+      {
+        "class": "Car",
+        "top": 242,
+        "left": 917,
+        "height": 65,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 307,
+        "left": 488,
+        "height": 68,
+        "width": 124
+      },
+      {
+        "class": "Car",
+        "top": 341,
+        "left": 112,
+        "height": 62,
+        "width": 136
+      },
+      {
+        "class": "Car",
+        "top": 123,
+        "left": 5,
+        "height": 88,
+        "width": 79
+      }
+    ]
+  },
+  {
+    "frame_id": 77,
+    "image_name": "frame_20190906150731_x_0000480.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706634753638,
+    "longitude": 10.188434051228729,
+    "altitude_m": 26.94,
+    "linear_vel": [
+      0.0081,
+      0.0524,
+      -0.0054
+    ],
+    "attitude_rad": [
+      0.1397,
+      0.0466,
+      2.6034
+    ],
+    "object_counts": {
+      "Car": 8,
+      "Truck": 2,
+      "Van": 6
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 150,
+        "left": 0,
+        "height": 34,
+        "width": 21
+      },
+      {
+        "class": "Car",
+        "top": 159,
+        "left": 11,
+        "height": 35,
+        "width": 46
+      },
+      {
+        "class": "Car",
+        "top": 161,
+        "left": 36,
+        "height": 37,
+        "width": 66
+      },
+      {
+        "class": "Car",
+        "top": 347,
+        "left": 32,
+        "height": 52,
+        "width": 104
+      },
+      {
+        "class": "Truck",
+        "top": 367,
+        "left": 194,
+        "height": 58,
+        "width": 103
+      },
+      {
+        "class": "Van",
+        "top": 320,
+        "left": 370,
+        "height": 43,
+        "width": 84
+      },
+      {
+        "class": "Van",
+        "top": 460,
+        "left": 533,
+        "height": 85,
+        "width": 101
+      },
+      {
+        "class": "Truck",
+        "top": 679,
+        "left": 65,
+        "height": 383,
+        "width": 622
+      },
+      {
+        "class": "Van",
+        "top": 551,
+        "left": 863,
+        "height": 88,
+        "width": 188
+      },
+      {
+        "class": "Car",
+        "top": 572,
+        "left": 1370,
+        "height": 74,
+        "width": 177
+      },
+      {
+        "class": "Van",
+        "top": 571,
+        "left": 1811,
+        "height": 87,
+        "width": 109
+      },
+      {
+        "class": "Car",
+        "top": 365,
+        "left": 1228,
+        "height": 51,
+        "width": 94
+      },
+      {
+        "class": "Van",
+        "top": 354,
+        "left": 1407,
+        "height": 95,
+        "width": 144
+      },
+      {
+        "class": "Car",
+        "top": 173,
+        "left": 1005,
+        "height": 34,
+        "width": 38
+      },
+      {
+        "class": "Van",
+        "top": 123,
+        "left": 1125,
+        "height": 41,
+        "width": 31
+      },
+      {
+        "class": "Car",
+        "top": 80,
+        "left": 1138,
+        "height": 21,
+        "width": 36
+      }
+    ]
+  },
+  {
+    "frame_id": 78,
+    "image_name": "frame_20190906150731_x_0000485.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706615257346,
+    "longitude": 10.188433772339025,
+    "altitude_m": 27.08,
+    "linear_vel": [
+      0.0146,
+      -0.0356,
+      -0.0014
+    ],
+    "attitude_rad": [
+      0.1204,
+      0.0425,
+      2.6056
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Van": 6,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 676,
+        "left": 29,
+        "height": 404,
+        "width": 660
+      },
+      {
+        "class": "Van",
+        "top": 485,
+        "left": 577,
+        "height": 115,
+        "width": 132
+      },
+      {
+        "class": "Van",
+        "top": 553,
+        "left": 1131,
+        "height": 107,
+        "width": 176
+      },
+      {
+        "class": "Van",
+        "top": 358,
+        "left": 1348,
+        "height": 79,
+        "width": 121
+      },
+      {
+        "class": "Car",
+        "top": 564,
+        "left": 1644,
+        "height": 98,
+        "width": 167
+      },
+      {
+        "class": "Car",
+        "top": 345,
+        "left": 1158,
+        "height": 57,
+        "width": 85
+      },
+      {
+        "class": "Car",
+        "top": 334,
+        "left": 568,
+        "height": 77,
+        "width": 93
+      },
+      {
+        "class": "Van",
+        "top": 316,
+        "left": 225,
+        "height": 42,
+        "width": 85
+      },
+      {
+        "class": "Van",
+        "top": 369,
+        "left": 238,
+        "height": 66,
+        "width": 108
+      },
+      {
+        "class": "Van",
+        "top": 357,
+        "left": 120,
+        "height": 52,
+        "width": 85
+      }
+    ]
+  },
+  {
+    "frame_id": 79,
+    "image_name": "frame_20190906150731_x_0000490.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706642732817,
+    "longitude": 10.188433135392323,
+    "altitude_m": 27.1,
+    "linear_vel": [
+      0.1089,
+      -0.03,
+      0.0435
+    ],
+    "attitude_rad": [
+      0.0966,
+      -0.0036,
+      2.6039
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 8,
+      "Van": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 616,
+        "left": 104,
+        "height": 464,
+        "width": 601
+      },
+      {
+        "class": "Car",
+        "top": 385,
+        "left": 473,
+        "height": 101,
+        "width": 152
+      },
+      {
+        "class": "Van",
+        "top": 507,
+        "left": 681,
+        "height": 112,
+        "width": 157
+      },
+      {
+        "class": "Van",
+        "top": 346,
+        "left": 1255,
+        "height": 87,
+        "width": 151
+      },
+      {
+        "class": "Van",
+        "top": 547,
+        "left": 1412,
+        "height": 109,
+        "width": 191
+      },
+      {
+        "class": "Car",
+        "top": 324,
+        "left": 1069,
+        "height": 56,
+        "width": 87
+      },
+      {
+        "class": "Car",
+        "top": 168,
+        "left": 1069,
+        "height": 58,
+        "width": 56
+      },
+      {
+        "class": "Car",
+        "top": 160,
+        "left": 986,
+        "height": 45,
+        "width": 59
+      },
+      {
+        "class": "Car",
+        "top": 353,
+        "left": 264,
+        "height": 117,
+        "width": 148
+      },
+      {
+        "class": "Car",
+        "top": 340,
+        "left": 163,
+        "height": 82,
+        "width": 103
+      },
+      {
+        "class": "Car",
+        "top": 287,
+        "left": 59,
+        "height": 85,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 335,
+        "left": 0,
+        "height": 45,
+        "width": 43
+      }
+    ]
+  },
+  {
+    "frame_id": 80,
+    "image_name": "frame_20190906150731_x_0000495.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706693222507,
+    "longitude": 10.188432344089433,
+    "altitude_m": 27.14,
+    "linear_vel": [
+      0.0413,
+      0.0245,
+      0.1865
+    ],
+    "attitude_rad": [
+      0.0782,
+      -0.0352,
+      2.604
+    ],
+    "object_counts": {
+      "Car": 10,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 531,
+        "left": 800,
+        "height": 122,
+        "width": 226
+      },
+      {
+        "class": "Car",
+        "top": 531,
+        "left": 1667,
+        "height": 139,
+        "width": 220
+      },
+      {
+        "class": "Car",
+        "top": 336,
+        "left": 1176,
+        "height": 73,
+        "width": 126
+      },
+      {
+        "class": "Car",
+        "top": 169,
+        "left": 985,
+        "height": 69,
+        "width": 104
+      },
+      {
+        "class": "Car",
+        "top": 315,
+        "left": 528,
+        "height": 73,
+        "width": 126
+      },
+      {
+        "class": "Car",
+        "top": 427,
+        "left": 487,
+        "height": 139,
+        "width": 97
+      },
+      {
+        "class": "Car",
+        "top": 374,
+        "left": 291,
+        "height": 87,
+        "width": 122
+      },
+      {
+        "class": "Car",
+        "top": 343,
+        "left": 173,
+        "height": 84,
+        "width": 115
+      },
+      {
+        "class": "Car",
+        "top": 319,
+        "left": 9,
+        "height": 66,
+        "width": 136
+      },
+      {
+        "class": "Truck",
+        "top": 698,
+        "left": 128,
+        "height": 366,
+        "width": 609
+      },
+      {
+        "class": "Car",
+        "top": 291,
+        "left": 964,
+        "height": 59,
+        "width": 69
+      }
+    ]
+  },
+  {
+    "frame_id": 81,
+    "image_name": "frame_20190906150731_x_0000500.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706686101891,
+    "longitude": 10.188433214436257,
+    "altitude_m": 26.82,
+    "linear_vel": [
+      0.0504,
+      -0.0113,
+      0.1293
+    ],
+    "attitude_rad": [
+      0.1117,
+      -0.0147,
+      2.6049
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Trailer": 1,
+      "Car": 12,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 585,
+        "left": 532,
+        "height": 253,
+        "width": 163
+      },
+      {
+        "class": "Trailer",
+        "top": 658,
+        "left": 97,
+        "height": 411,
+        "width": 533
+      },
+      {
+        "class": "Car",
+        "top": 496,
+        "left": 551,
+        "height": 99,
+        "width": 106
+      },
+      {
+        "class": "Van",
+        "top": 530,
+        "left": 1015,
+        "height": 92,
+        "width": 193
+      },
+      {
+        "class": "Van",
+        "top": 297,
+        "left": 1091,
+        "height": 83,
+        "width": 108
+      },
+      {
+        "class": "Car",
+        "top": 373,
+        "left": 500,
+        "height": 68,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 366,
+        "left": 308,
+        "height": 73,
+        "width": 90
+      },
+      {
+        "class": "Car",
+        "top": 93,
+        "left": 1120,
+        "height": 40,
+        "width": 55
+      },
+      {
+        "class": "Car",
+        "top": 205,
+        "left": 986,
+        "height": 42,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 67,
+        "left": 1147,
+        "height": 30,
+        "width": 37
+      },
+      {
+        "class": "Car",
+        "top": 162,
+        "left": 982,
+        "height": 35,
+        "width": 70
+      },
+      {
+        "class": "Car",
+        "top": 361,
+        "left": 208,
+        "height": 48,
+        "width": 80
+      },
+      {
+        "class": "Car",
+        "top": 338,
+        "left": 109,
+        "height": 49,
+        "width": 83
+      },
+      {
+        "class": "Car",
+        "top": 138,
+        "left": 16,
+        "height": 49,
+        "width": 49
+      },
+      {
+        "class": "Car",
+        "top": 146,
+        "left": 0,
+        "height": 32,
+        "width": 26
+      },
+      {
+        "class": "Car",
+        "top": 26,
+        "left": 733,
+        "height": 32,
+        "width": 45
+      }
+    ]
+  },
+  {
+    "frame_id": 82,
+    "image_name": "frame_20190906150731_x_0000505.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706674276641,
+    "longitude": 10.188433067851852,
+    "altitude_m": 26.52,
+    "linear_vel": [
+      -0.1533,
+      0.0373,
+      -0.1674
+    ],
+    "attitude_rad": [
+      0.0995,
+      -0.0656,
+      2.6052
+    ],
+    "object_counts": {
+      "Car": 3,
+      "Van": 2,
+      "Trailer": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 302,
+        "left": 95,
+        "height": 341,
+        "width": 760
+      },
+      {
+        "class": "Van",
+        "top": 541,
+        "left": 1262,
+        "height": 76,
+        "width": 123
+      },
+      {
+        "class": "Van",
+        "top": 293,
+        "left": 979,
+        "height": 98,
+        "width": 212
+      },
+      {
+        "class": "Trailer",
+        "top": 732,
+        "left": 113,
+        "height": 310,
+        "width": 548
+      },
+      {
+        "class": "Truck",
+        "top": 643,
+        "left": 542,
+        "height": 115,
+        "width": 238
+      },
+      {
+        "class": "Car",
+        "top": 236,
+        "left": 899,
+        "height": 36,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 152,
+        "left": 0,
+        "height": 53,
+        "width": 78
+      }
+    ]
+  },
+  {
+    "frame_id": 83,
+    "image_name": "frame_20190906150731_x_0000510.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706550450756,
+    "longitude": 10.188433854827831,
+    "altitude_m": 26.9,
+    "linear_vel": [
+      -0.0964,
+      -0.0119,
+      -0.1555
+    ],
+    "attitude_rad": [
+      0.1012,
+      -0.003,
+      2.6042
+    ],
+    "object_counts": {
+      "Van": 1,
+      "Car": 8,
+      "Trailer": 1
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 530,
+        "left": 1523,
+        "height": 129,
+        "width": 213
+      },
+      {
+        "class": "Car",
+        "top": 558,
+        "left": 910,
+        "height": 77,
+        "width": 157
+      },
+      {
+        "class": "Car",
+        "top": 481,
+        "left": 521,
+        "height": 118,
+        "width": 154
+      },
+      {
+        "class": "Car",
+        "top": 373,
+        "left": 247,
+        "height": 73,
+        "width": 120
+      },
+      {
+        "class": "Car",
+        "top": 345,
+        "left": 139,
+        "height": 7,
+        "width": 17
+      },
+      {
+        "class": "Car",
+        "top": 359,
+        "left": 139,
+        "height": 66,
+        "width": 136
+      },
+      {
+        "class": "Car",
+        "top": 331,
+        "left": 0,
+        "height": 56,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 139,
+        "left": 1067,
+        "height": 52,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 250,
+        "left": 899,
+        "height": 42,
+        "width": 112
+      },
+      {
+        "class": "Trailer",
+        "top": 670,
+        "left": 86,
+        "height": 407,
+        "width": 624
+      }
+    ]
+  },
+  {
+    "frame_id": 84,
+    "image_name": "frame_20190906150731_x_0000515.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706529043725,
+    "longitude": 10.188434454920264,
+    "altitude_m": 26.95,
+    "linear_vel": [
+      0.0233,
+      0.0045,
+      0.003
+    ],
+    "attitude_rad": [
+      0.1156,
+      -0.0293,
+      2.6045
+    ],
+    "object_counts": {
+      "Car": 11,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 551,
+        "left": 1135,
+        "height": 66,
+        "width": 104
+      },
+      {
+        "class": "Car",
+        "top": 537,
+        "left": 658,
+        "height": 75,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 459,
+        "left": 460,
+        "height": 82,
+        "width": 100
+      },
+      {
+        "class": "Car",
+        "top": 308,
+        "left": 543,
+        "height": 49,
+        "width": 54
+      },
+      {
+        "class": "Car",
+        "top": 173,
+        "left": 1055,
+        "height": 30,
+        "width": 43
+      },
+      {
+        "class": "Car",
+        "top": 171,
+        "left": 1002,
+        "height": 26,
+        "width": 43
+      },
+      {
+        "class": "Car",
+        "top": 396,
+        "left": 324,
+        "height": 61,
+        "width": 72
+      },
+      {
+        "class": "Car",
+        "top": 252,
+        "left": 887,
+        "height": 58,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 361,
+        "left": 183,
+        "height": 63,
+        "width": 103
+      },
+      {
+        "class": "Car",
+        "top": 345,
+        "left": 46,
+        "height": 49,
+        "width": 88
+      },
+      {
+        "class": "Truck",
+        "top": 660,
+        "left": 118,
+        "height": 420,
+        "width": 597
+      },
+      {
+        "class": "Car",
+        "top": 167,
+        "left": 11,
+        "height": 26,
+        "width": 72
+      }
+    ]
+  },
+  {
+    "frame_id": 85,
+    "image_name": "frame_20190906150731_x_0000520.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207065526980074,
+    "longitude": 10.188434286679735,
+    "altitude_m": 26.93,
+    "linear_vel": [
+      0.0427,
+      -0.0191,
+      0.0193
+    ],
+    "attitude_rad": [
+      0.0954,
+      -0.0321,
+      2.6035
+    ],
+    "object_counts": {
+      "Car": 9,
+      "Truck": 1,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 346,
+        "left": 102,
+        "height": 82,
+        "width": 116
+      },
+      {
+        "class": "Car",
+        "top": 372,
+        "left": 240,
+        "height": 85,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 430,
+        "left": 375,
+        "height": 72,
+        "width": 77
+      },
+      {
+        "class": "Car",
+        "top": 308,
+        "left": 383,
+        "height": 77,
+        "width": 133
+      },
+      {
+        "class": "Car",
+        "top": 476,
+        "left": 551,
+        "height": 92,
+        "width": 146
+      },
+      {
+        "class": "Car",
+        "top": 539,
+        "left": 827,
+        "height": 80,
+        "width": 173
+      },
+      {
+        "class": "Truck",
+        "top": 637,
+        "left": 139,
+        "height": 443,
+        "width": 574
+      },
+      {
+        "class": "Car",
+        "top": 537,
+        "left": 1364,
+        "height": 111,
+        "width": 130
+      },
+      {
+        "class": "Van",
+        "top": 367,
+        "left": 1499,
+        "height": 85,
+        "width": 168
+      },
+      {
+        "class": "Car",
+        "top": 200,
+        "left": 1013,
+        "height": 40,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 141,
+        "left": 1005,
+        "height": 72,
+        "width": 69
+      }
+    ]
+  },
+  {
+    "frame_id": 86,
+    "image_name": "frame_20190906150731_x_0000525.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207065673383255,
+    "longitude": 10.188434156274203,
+    "altitude_m": 26.94,
+    "linear_vel": [
+      -0.0705,
+      0.0016,
+      0.0136
+    ],
+    "attitude_rad": [
+      0.1075,
+      -0.0832,
+      2.6054
+    ],
+    "object_counts": {
+      "Car": 10,
+      "Truck": 1,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 566,
+        "left": 1632,
+        "height": 69,
+        "width": 157
+      },
+      {
+        "class": "Car",
+        "top": 559,
+        "left": 1077,
+        "height": 66,
+        "width": 128
+      },
+      {
+        "class": "Car",
+        "top": 529,
+        "left": 717,
+        "height": 71,
+        "width": 129
+      },
+      {
+        "class": "Car",
+        "top": 464,
+        "left": 444,
+        "height": 74,
+        "width": 84
+      },
+      {
+        "class": "Car",
+        "top": 385,
+        "left": 324,
+        "height": 77,
+        "width": 85
+      },
+      {
+        "class": "Car",
+        "top": 360,
+        "left": 168,
+        "height": 55,
+        "width": 99
+      },
+      {
+        "class": "Car",
+        "top": 318,
+        "left": 282,
+        "height": 32,
+        "width": 65
+      },
+      {
+        "class": "Car",
+        "top": 155,
+        "left": 0,
+        "height": 34,
+        "width": 76
+      },
+      {
+        "class": "Car",
+        "top": 219,
+        "left": 990,
+        "height": 45,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 177,
+        "left": 1044,
+        "height": 37,
+        "width": 50
+      },
+      {
+        "class": "Truck",
+        "top": 650,
+        "left": 146,
+        "height": 424,
+        "width": 574
+      },
+      {
+        "class": "Van",
+        "top": 350,
+        "left": 1377,
+        "height": 72,
+        "width": 134
+      },
+      {
+        "class": "Van",
+        "top": 311,
+        "left": 518,
+        "height": 39,
+        "width": 122
+      }
+    ]
+  },
+  {
+    "frame_id": 87,
+    "image_name": "frame_20190906150731_x_0000530.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706399384413,
+    "longitude": 10.188434746580976,
+    "altitude_m": 26.9,
+    "linear_vel": [
+      -0.1248,
+      0.0151,
+      -0.0337
+    ],
+    "attitude_rad": [
+      0.0838,
+      0.0088,
+      2.6057
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Van": 2,
+      "Car": 8
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 651,
+        "left": 134,
+        "height": 415,
+        "width": 525
+      },
+      {
+        "class": "Van",
+        "top": 339,
+        "left": 1259,
+        "height": 88,
+        "width": 137
+      },
+      {
+        "class": "Van",
+        "top": 298,
+        "left": 371,
+        "height": 71,
+        "width": 121
+      },
+      {
+        "class": "Car",
+        "top": 530,
+        "left": 913,
+        "height": 108,
+        "width": 141
+      },
+      {
+        "class": "Car",
+        "top": 543,
+        "left": 1309,
+        "height": 91,
+        "width": 137
+      },
+      {
+        "class": "Car",
+        "top": 373,
+        "left": 1542,
+        "height": 70,
+        "width": 108
+      },
+      {
+        "class": "Car",
+        "top": 501,
+        "left": 550,
+        "height": 96,
+        "width": 121
+      },
+      {
+        "class": "Car",
+        "top": 410,
+        "left": 367,
+        "height": 108,
+        "width": 113
+      },
+      {
+        "class": "Car",
+        "top": 373,
+        "left": 213,
+        "height": 66,
+        "width": 121
+      },
+      {
+        "class": "Car",
+        "top": 289,
+        "left": 113,
+        "height": 79,
+        "width": 117
+      },
+      {
+        "class": "Car",
+        "top": 252,
+        "left": 921,
+        "height": 46,
+        "width": 79
+      }
+    ]
+  },
+  {
+    "frame_id": 88,
+    "image_name": "frame_20190906150731_x_0000535.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20705977974263,
+    "longitude": 10.188438098642155,
+    "altitude_m": 26.84,
+    "linear_vel": [
+      -1.1875,
+      0.5987,
+      -0.0401
+    ],
+    "attitude_rad": [
+      0.0986,
+      -0.0849,
+      2.6041
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 8,
+      "Van": 2
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 651,
+        "left": 88,
+        "height": 429,
+        "width": 620
+      },
+      {
+        "class": "Car",
+        "top": 580,
+        "left": 1604,
+        "height": 94,
+        "width": 186
+      },
+      {
+        "class": "Car",
+        "top": 368,
+        "left": 1448,
+        "height": 84,
+        "width": 107
+      },
+      {
+        "class": "Car",
+        "top": 556,
+        "left": 1134,
+        "height": 93,
+        "width": 167
+      },
+      {
+        "class": "Car",
+        "top": 547,
+        "left": 726,
+        "height": 89,
+        "width": 137
+      },
+      {
+        "class": "Van",
+        "top": 325,
+        "left": 1134,
+        "height": 114,
+        "width": 137
+      },
+      {
+        "class": "Van",
+        "top": 301,
+        "left": 197,
+        "height": 60,
+        "width": 147
+      },
+      {
+        "class": "Car",
+        "top": 303,
+        "left": 499,
+        "height": 76,
+        "width": 94
+      },
+      {
+        "class": "Car",
+        "top": 469,
+        "left": 412,
+        "height": 95,
+        "width": 124
+      },
+      {
+        "class": "Car",
+        "top": 394,
+        "left": 261,
+        "height": 65,
+        "width": 89
+      },
+      {
+        "class": "Car",
+        "top": 304,
+        "left": 0,
+        "height": 67,
+        "width": 52
+      }
+    ]
+  },
+  {
+    "frame_id": 89,
+    "image_name": "frame_20190906150731_x_0000540.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20704994900276,
+    "longitude": 10.188446090119752,
+    "altitude_m": 27.08,
+    "linear_vel": [
+      -0.4555,
+      0.1878,
+      0.0353
+    ],
+    "attitude_rad": [
+      0.0447,
+      0.1647,
+      2.6066
+    ],
+    "object_counts": {
+      "Car": 9,
+      "Van": 6,
+      "Truck": 1,
+      "Trailer": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 538,
+        "left": 523,
+        "height": 93,
+        "width": 129
+      },
+      {
+        "class": "Car",
+        "top": 597,
+        "left": 931,
+        "height": 70,
+        "width": 171
+      },
+      {
+        "class": "Car",
+        "top": 427,
+        "left": 305,
+        "height": 67,
+        "width": 106
+      },
+      {
+        "class": "Van",
+        "top": 324,
+        "left": 333,
+        "height": 55,
+        "width": 100
+      },
+      {
+        "class": "Van",
+        "top": 301,
+        "left": 31,
+        "height": 55,
+        "width": 121
+      },
+      {
+        "class": "Car",
+        "top": 352,
+        "left": 0,
+        "height": 58,
+        "width": 39
+      },
+      {
+        "class": "Car",
+        "top": 168,
+        "left": 17,
+        "height": 33,
+        "width": 61
+      },
+      {
+        "class": "Car",
+        "top": 155,
+        "left": 0,
+        "height": 33,
+        "width": 48
+      },
+      {
+        "class": "Van",
+        "top": 74,
+        "left": 338,
+        "height": 31,
+        "width": 64
+      },
+      {
+        "class": "Van",
+        "top": 68,
+        "left": 399,
+        "height": 36,
+        "width": 57
+      },
+      {
+        "class": "Van",
+        "top": 50,
+        "left": 505,
+        "height": 28,
+        "width": 50
+      },
+      {
+        "class": "Car",
+        "top": 206,
+        "left": 1019,
+        "height": 56,
+        "width": 48
+      },
+      {
+        "class": "Van",
+        "top": 326,
+        "left": 1022,
+        "height": 71,
+        "width": 118
+      },
+      {
+        "class": "Car",
+        "top": 393,
+        "left": 1354,
+        "height": 53,
+        "width": 106
+      },
+      {
+        "class": "Car",
+        "top": 587,
+        "left": 1394,
+        "height": 85,
+        "width": 167
+      },
+      {
+        "class": "Truck",
+        "top": 692,
+        "left": 496,
+        "height": 163,
+        "width": 187
+      },
+      {
+        "class": "Trailer",
+        "top": 729,
+        "left": 93,
+        "height": 351,
+        "width": 508
+      }
+    ]
+  },
+  {
+    "frame_id": 90,
+    "image_name": "frame_20190906150731_x_0000545.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207048570611875,
+    "longitude": 10.188448563149452,
+    "altitude_m": 27.1,
+    "linear_vel": [
+      0.6551,
+      -0.2594,
+      0.1447
+    ],
+    "attitude_rad": [
+      0.1107,
+      0.1835,
+      2.6045
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 8
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 661,
+        "left": 30,
+        "height": 419,
+        "width": 697
+      },
+      {
+        "class": "Car",
+        "top": 580,
+        "left": 1671,
+        "height": 101,
+        "width": 156
+      },
+      {
+        "class": "Car",
+        "top": 577,
+        "left": 1216,
+        "height": 87,
+        "width": 135
+      },
+      {
+        "class": "Car",
+        "top": 376,
+        "left": 1265,
+        "height": 60,
+        "width": 101
+      },
+      {
+        "class": "Car",
+        "top": 564,
+        "left": 694,
+        "height": 88,
+        "width": 146
+      },
+      {
+        "class": "Car",
+        "top": 447,
+        "left": 356,
+        "height": 91,
+        "width": 129
+      },
+      {
+        "class": "Car",
+        "top": 316,
+        "left": 176,
+        "height": 51,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 344,
+        "left": 54,
+        "height": 93,
+        "width": 87
+      },
+      {
+        "class": "Car",
+        "top": 210,
+        "left": 978,
+        "height": 57,
+        "width": 79
+      }
+    ]
+  },
+  {
+    "frame_id": 91,
+    "image_name": "frame_20190906150731_x_0000550.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20705410940478,
+    "longitude": 10.188444807079083,
+    "altitude_m": 26.66,
+    "linear_vel": [
+      0.0294,
+      -0.048,
+      -0.0414
+    ],
+    "attitude_rad": [
+      0.1086,
+      -0.1056,
+      2.605
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 9
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 699,
+        "left": 86,
+        "height": 381,
+        "width": 640
+      },
+      {
+        "class": "Car",
+        "top": 578,
+        "left": 943,
+        "height": 77,
+        "width": 139
+      },
+      {
+        "class": "Car",
+        "top": 589,
+        "left": 1484,
+        "height": 70,
+        "width": 140
+      },
+      {
+        "class": "Car",
+        "top": 353,
+        "left": 1174,
+        "height": 64,
+        "width": 88
+      },
+      {
+        "class": "Car",
+        "top": 237,
+        "left": 963,
+        "height": 39,
+        "width": 44
+      },
+      {
+        "class": "Car",
+        "top": 329,
+        "left": 484,
+        "height": 44,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 498,
+        "left": 449,
+        "height": 84,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 364,
+        "left": 154,
+        "height": 66,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 303,
+        "left": 18,
+        "height": 61,
+        "width": 70
+      },
+      {
+        "class": "Car",
+        "top": 162,
+        "left": 0,
+        "height": 42,
+        "width": 55
+      }
+    ]
+  },
+  {
+    "frame_id": 92,
+    "image_name": "frame_20190906150731_x_0000555.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20705834836314,
+    "longitude": 10.188439614265675,
+    "altitude_m": 26.77,
+    "linear_vel": [
+      1.4979,
+      -1.0669,
+      -0.0809
+    ],
+    "attitude_rad": [
+      0.1745,
+      0.0372,
+      2.6
+    ],
+    "object_counts": {
+      "Truck": 2,
+      "Car": 7,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 670,
+        "left": 122,
+        "height": 410,
+        "width": 569
+      },
+      {
+        "class": "Car",
+        "top": 574,
+        "left": 1221,
+        "height": 66,
+        "width": 117
+      },
+      {
+        "class": "Car",
+        "top": 574,
+        "left": 1791,
+        "height": 87,
+        "width": 119
+      },
+      {
+        "class": "Car",
+        "top": 332,
+        "left": 1075,
+        "height": 54,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 532,
+        "left": 560,
+        "height": 81,
+        "width": 140
+      },
+      {
+        "class": "Car",
+        "top": 383,
+        "left": 238,
+        "height": 78,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 323,
+        "left": 333,
+        "height": 48,
+        "width": 72
+      },
+      {
+        "class": "Van",
+        "top": 267,
+        "left": 554,
+        "height": 107,
+        "width": 107
+      },
+      {
+        "class": "Truck",
+        "top": 237,
+        "left": 926,
+        "height": 60,
+        "width": 75
+      },
+      {
+        "class": "Car",
+        "top": 156,
+        "left": 8,
+        "height": 42,
+        "width": 36
+      }
+    ]
+  },
+  {
+    "frame_id": 93,
+    "image_name": "frame_20190906150731_x_0000560.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20706758110406,
+    "longitude": 10.188428790797753,
+    "altitude_m": 26.87,
+    "linear_vel": [
+      0.392,
+      -0.3248,
+      -0.1225
+    ],
+    "attitude_rad": [
+      0.154,
+      -0.1264,
+      2.6007
+    ],
+    "object_counts": {
+      "Trailer": 2,
+      "Human": 1,
+      "Bicycle": 1,
+      "Car": 7,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Trailer",
+        "top": 654,
+        "left": 185,
+        "height": 423,
+        "width": 456
+      },
+      {
+        "class": "Human",
+        "top": 684,
+        "left": 801,
+        "height": 30,
+        "width": 50
+      },
+      {
+        "class": "Bicycle",
+        "top": 711,
+        "left": 782,
+        "height": 42,
+        "width": 79
+      },
+      {
+        "class": "Car",
+        "top": 563,
+        "left": 1487,
+        "height": 121,
+        "width": 170
+      },
+      {
+        "class": "Car",
+        "top": 556,
+        "left": 760,
+        "height": 99,
+        "width": 151
+      },
+      {
+        "class": "Car",
+        "top": 427,
+        "left": 349,
+        "height": 80,
+        "width": 117
+      },
+      {
+        "class": "Car",
+        "top": 315,
+        "left": 181,
+        "height": 70,
+        "width": 131
+      },
+      {
+        "class": "Car",
+        "top": 320,
+        "left": 963,
+        "height": 53,
+        "width": 92
+      },
+      {
+        "class": "Car",
+        "top": 250,
+        "left": 911,
+        "height": 40,
+        "width": 69
+      },
+      {
+        "class": "Car",
+        "top": 171,
+        "left": 5,
+        "height": 42,
+        "width": 82
+      },
+      {
+        "class": "Van",
+        "top": 305,
+        "left": 386,
+        "height": 74,
+        "width": 120
+      },
+      {
+        "class": "Trailer",
+        "top": 339,
+        "left": 1471,
+        "height": 101,
+        "width": 274
+      }
+    ]
+  },
+  {
+    "frame_id": 94,
+    "image_name": "frame_20190906150731_x_0000565.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707146566986,
+    "longitude": 10.188422335772435,
+    "altitude_m": 27.28,
+    "linear_vel": [
+      0.4824,
+      -0.4523,
+      0.0897
+    ],
+    "attitude_rad": [
+      0.1251,
+      -0.1961,
+      2.5954
+    ],
+    "object_counts": {
+      "Van": 2,
+      "Truck": 1,
+      "Trailer": 1,
+      "Car": 4,
+      "Human": 1,
+      "Bicycle": 1
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 325,
+        "left": 1364,
+        "height": 99,
+        "width": 359
+      },
+      {
+        "class": "Truck",
+        "top": 619,
+        "left": 552,
+        "height": 174,
+        "width": 203
+      },
+      {
+        "class": "Trailer",
+        "top": 690,
+        "left": 105,
+        "height": 361,
+        "width": 642
+      },
+      {
+        "class": "Car",
+        "top": 540,
+        "left": 985,
+        "height": 94,
+        "width": 169
+      },
+      {
+        "class": "Car",
+        "top": 571,
+        "left": 1766,
+        "height": 76,
+        "width": 154
+      },
+      {
+        "class": "Car",
+        "top": 399,
+        "left": 431,
+        "height": 162,
+        "width": 144
+      },
+      {
+        "class": "Car",
+        "top": 282,
+        "left": 9,
+        "height": 101,
+        "width": 139
+      },
+      {
+        "class": "Van",
+        "top": 252,
+        "left": 201,
+        "height": 106,
+        "width": 185
+      },
+      {
+        "class": "Human",
+        "top": 634,
+        "left": 896,
+        "height": 56,
+        "width": 51
+      },
+      {
+        "class": "Bicycle",
+        "top": 669,
+        "left": 876,
+        "height": 66,
+        "width": 83
+      }
+    ]
+  },
+  {
+    "frame_id": 95,
+    "image_name": "frame_20190906150731_x_0000570.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707420392188,
+    "longitude": 10.188417800443194,
+    "altitude_m": 27.02,
+    "linear_vel": [
+      -0.0252,
+      -0.0802,
+      0.0876
+    ],
+    "attitude_rad": [
+      0.1264,
+      -0.074,
+      2.603
+    ],
+    "object_counts": {
+      "Truck": 2,
+      "Bicycle": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 638,
+        "left": 185,
+        "height": 408,
+        "width": 524
+      },
+      {
+        "class": "Bicycle",
+        "top": 647,
+        "left": 972,
+        "height": 39,
+        "width": 59
+      },
+      {
+        "class": "Truck",
+        "top": 335,
+        "left": 1281,
+        "height": 66,
+        "width": 209
+      }
+    ]
+  },
+  {
+    "frame_id": 96,
+    "image_name": "frame_20190906150731_x_0000575.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207074677350974,
+    "longitude": 10.188417148427872,
+    "altitude_m": 26.87,
+    "linear_vel": [
+      -0.0013,
+      0.0507,
+      -0.054
+    ],
+    "attitude_rad": [
+      0.1658,
+      -0.0667,
+      2.6036
+    ],
+    "object_counts": {
+      "Van": 1,
+      "Bicycle": 1,
+      "Human": 1,
+      "Truck": 2,
+      "Car": 4
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 543,
+        "left": 670,
+        "height": 71,
+        "width": 125
+      },
+      {
+        "class": "Bicycle",
+        "top": 646,
+        "left": 1074,
+        "height": 30,
+        "width": 56
+      },
+      {
+        "class": "Human",
+        "top": 626,
+        "left": 1087,
+        "height": 55,
+        "width": 37
+      },
+      {
+        "class": "Truck",
+        "top": 319,
+        "left": 1192,
+        "height": 105,
+        "width": 210
+      },
+      {
+        "class": "Truck",
+        "top": 616,
+        "left": 226,
+        "height": 433,
+        "width": 521
+      },
+      {
+        "class": "Car",
+        "top": 161,
+        "left": 50,
+        "height": 31,
+        "width": 57
+      },
+      {
+        "class": "Car",
+        "top": 151,
+        "left": 0,
+        "height": 33,
+        "width": 32
+      },
+      {
+        "class": "Car",
+        "top": 568,
+        "left": 1473,
+        "height": 60,
+        "width": 130
+      },
+      {
+        "class": "Car",
+        "top": 326,
+        "left": 617,
+        "height": 33,
+        "width": 75
+      }
+    ]
+  },
+  {
+    "frame_id": 97,
+    "image_name": "frame_20190906150731_x_0000580.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207074839915876,
+    "longitude": 10.188417886802473,
+    "altitude_m": 26.92,
+    "linear_vel": [
+      -0.037,
+      -0.0155,
+      -0.0173
+    ],
+    "attitude_rad": [
+      0.1597,
+      -0.0703,
+      2.6049
+    ],
+    "object_counts": {
+      "Truck": 2,
+      "Car": 4,
+      "Bicycle": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 291,
+        "left": 1102,
+        "height": 141,
+        "width": 214
+      },
+      {
+        "class": "Truck",
+        "top": 589,
+        "left": 281,
+        "height": 372,
+        "width": 479
+      },
+      {
+        "class": "Car",
+        "top": 553,
+        "left": 850,
+        "height": 83,
+        "width": 147
+      },
+      {
+        "class": "Bicycle",
+        "top": 627,
+        "left": 1186,
+        "height": 28,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 572,
+        "left": 1748,
+        "height": 86,
+        "width": 161
+      },
+      {
+        "class": "Car",
+        "top": 386,
+        "left": 1518,
+        "height": 37,
+        "width": 90
+      },
+      {
+        "class": "Car",
+        "top": 312,
+        "left": 468,
+        "height": 54,
+        "width": 111
+      }
+    ]
+  },
+  {
+    "frame_id": 98,
+    "image_name": "frame_20190906150731_x_0000585.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070746811778,
+    "longitude": 10.188417705128987,
+    "altitude_m": 27.01,
+    "linear_vel": [
+      -0.0621,
+      0.065,
+      -0.0694
+    ],
+    "attitude_rad": [
+      0.1573,
+      -0.057,
+      2.5983
+    ],
+    "object_counts": {
+      "Trailer": 1,
+      "Car": 3,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Trailer",
+        "top": 586,
+        "left": 297,
+        "height": 347,
+        "width": 550
+      },
+      {
+        "class": "Car",
+        "top": 534,
+        "left": 1041,
+        "height": 142,
+        "width": 172
+      },
+      {
+        "class": "Car",
+        "top": 350,
+        "left": 1372,
+        "height": 86,
+        "width": 159
+      },
+      {
+        "class": "Truck",
+        "top": 260,
+        "left": 1002,
+        "height": 154,
+        "width": 258
+      },
+      {
+        "class": "Car",
+        "top": 282,
+        "left": 323,
+        "height": 124,
+        "width": 146
+      }
+    ]
+  },
+  {
+    "frame_id": 99,
+    "image_name": "frame_20190906150731_x_0000590.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707456935685,
+    "longitude": 10.188418020181016,
+    "altitude_m": 27.19,
+    "linear_vel": [
+      0.0306,
+      -0.0278,
+      0.0262
+    ],
+    "attitude_rad": [
+      0.1166,
+      -0.1131,
+      2.9608
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Bicycle": 1,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 583,
+        "left": 0,
+        "height": 480,
+        "width": 590
+      },
+      {
+        "class": "Bicycle",
+        "top": 545,
+        "left": 1037,
+        "height": 96,
+        "width": 68
+      },
+      {
+        "class": "Car",
+        "top": 427,
+        "left": 1687,
+        "height": 97,
+        "width": 138
+      },
+      {
+        "class": "Car",
+        "top": 510,
+        "left": 898,
+        "height": 101,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 432,
+        "left": 0,
+        "height": 132,
+        "width": 178
+      }
+    ]
+  },
+  {
+    "frame_id": 100,
+    "image_name": "frame_20190906150731_x_0000595.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707497469718,
+    "longitude": 10.188418443881803,
+    "altitude_m": 26.91,
+    "linear_vel": [
+      -0.001,
+      0.0682,
+      0.1294
+    ],
+    "attitude_rad": [
+      0.1319,
+      -0.0905,
+      -3.112
+    ],
+    "object_counts": {
+      "Truck": 2,
+      "Car": 4
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 607,
+        "left": 0,
+        "height": 384,
+        "width": 375
+      },
+      {
+        "class": "Car",
+        "top": 475,
+        "left": 925,
+        "height": 75,
+        "width": 121
+      },
+      {
+        "class": "Car",
+        "top": 363,
+        "left": 1603,
+        "height": 51,
+        "width": 80
+      },
+      {
+        "class": "Car",
+        "top": 332,
+        "left": 869,
+        "height": 50,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 365,
+        "left": 593,
+        "height": 39,
+        "width": 82
+      },
+      {
+        "class": "Truck",
+        "top": 317,
+        "left": 198,
+        "height": 76,
+        "width": 237
+      }
+    ]
+  },
+  {
+    "frame_id": 101,
+    "image_name": "frame_20190906150731_x_0000600.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707552110886,
+    "longitude": 10.188419785947907,
+    "altitude_m": 26.88,
+    "linear_vel": [
+      -0.014,
+      0.0045,
+      0.0208
+    ],
+    "attitude_rad": [
+      0.1469,
+      -0.1235,
+      -3.111
+    ],
+    "object_counts": {
+      "Car": 4,
+      "Bicycle": 1,
+      "Truck": 2
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 330,
+        "left": 1764,
+        "height": 66,
+        "width": 94
+      },
+      {
+        "class": "Car",
+        "top": 439,
+        "left": 1162,
+        "height": 64,
+        "width": 115
+      },
+      {
+        "class": "Bicycle",
+        "top": 489,
+        "left": 1080,
+        "height": 53,
+        "width": 50
+      },
+      {
+        "class": "Car",
+        "top": 330,
+        "left": 784,
+        "height": 57,
+        "width": 110
+      },
+      {
+        "class": "Car",
+        "top": 351,
+        "left": 489,
+        "height": 51,
+        "width": 110
+      },
+      {
+        "class": "Truck",
+        "top": 539,
+        "left": 0,
+        "height": 352,
+        "width": 486
+      },
+      {
+        "class": "Truck",
+        "top": 311,
+        "left": 170,
+        "height": 76,
+        "width": 189
+      }
+    ]
+  },
+  {
+    "frame_id": 102,
+    "image_name": "frame_20190906150731_x_0000605.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207076018655215,
+    "longitude": 10.18842005169035,
+    "altitude_m": 26.83,
+    "linear_vel": [
+      -0.0185,
+      0.0099,
+      0.0487
+    ],
+    "attitude_rad": [
+      0.1331,
+      -0.122,
+      -3.1119
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 3,
+      "Human": 5,
+      "Van": 1,
+      "Bicycle": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 491,
+        "left": 119,
+        "height": 314,
+        "width": 544
+      },
+      {
+        "class": "Car",
+        "top": 406,
+        "left": 1380,
+        "height": 55,
+        "width": 96
+      },
+      {
+        "class": "Human",
+        "top": 454,
+        "left": 1541,
+        "height": 50,
+        "width": 20
+      },
+      {
+        "class": "Human",
+        "top": 441,
+        "left": 1641,
+        "height": 48,
+        "width": 14
+      },
+      {
+        "class": "Human",
+        "top": 441,
+        "left": 1676,
+        "height": 35,
+        "width": 14
+      },
+      {
+        "class": "Car",
+        "top": 334,
+        "left": 693,
+        "height": 86,
+        "width": 148
+      },
+      {
+        "class": "Car",
+        "top": 344,
+        "left": 409,
+        "height": 56,
+        "width": 96
+      },
+      {
+        "class": "Van",
+        "top": 304,
+        "left": 2,
+        "height": 137,
+        "width": 234
+      },
+      {
+        "class": "Human",
+        "top": 419,
+        "left": 1764,
+        "height": 47,
+        "width": 27
+      },
+      {
+        "class": "Human",
+        "top": 444,
+        "left": 1707,
+        "height": 32,
+        "width": 29
+      },
+      {
+        "class": "Bicycle",
+        "top": 476,
+        "left": 1198,
+        "height": 39,
+        "width": 38
+      }
+    ]
+  },
+  {
+    "frame_id": 103,
+    "image_name": "frame_20190906150731_x_0000610.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707594577595,
+    "longitude": 10.188419758062022,
+    "altitude_m": 26.81,
+    "linear_vel": [
+      -0.1089,
+      0.0098,
+      0.0104
+    ],
+    "attitude_rad": [
+      0.1374,
+      -0.0828,
+      2.9983
+    ],
+    "object_counts": {
+      "Car": 4,
+      "Trailer": 2,
+      "Truck": 2,
+      "Motorbike": 1,
+      "Human": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 598,
+        "left": 226,
+        "height": 78,
+        "width": 132
+      },
+      {
+        "class": "Car",
+        "top": 831,
+        "left": 112,
+        "height": 146,
+        "width": 135
+      },
+      {
+        "class": "Trailer",
+        "top": 420,
+        "left": 519,
+        "height": 229,
+        "width": 271
+      },
+      {
+        "class": "Truck",
+        "top": 429,
+        "left": 789,
+        "height": 82,
+        "width": 26
+      },
+      {
+        "class": "Car",
+        "top": 330,
+        "left": 801,
+        "height": 63,
+        "width": 99
+      },
+      {
+        "class": "Car",
+        "top": 434,
+        "left": 1824,
+        "height": 40,
+        "width": 96
+      },
+      {
+        "class": "Motorbike",
+        "top": 511,
+        "left": 1519,
+        "height": 18,
+        "width": 44
+      },
+      {
+        "class": "Human",
+        "top": 495,
+        "left": 1535,
+        "height": 15,
+        "width": 26
+      },
+      {
+        "class": "Trailer",
+        "top": 301,
+        "left": 220,
+        "height": 70,
+        "width": 192
+      },
+      {
+        "class": "Truck",
+        "top": 323,
+        "left": 164,
+        "height": 72,
+        "width": 54
+      }
+    ]
+  },
+  {
+    "frame_id": 104,
+    "image_name": "frame_20190906150731_x_0000615.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070753933998,
+    "longitude": 10.18841930732963,
+    "altitude_m": 26.92,
+    "linear_vel": [
+      0.056,
+      -0.0658,
+      -0.0683
+    ],
+    "attitude_rad": [
+      0.1073,
+      -0.1357,
+      -2.9313
+    ],
+    "object_counts": {
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 374,
+        "left": 223,
+        "height": 49,
+        "width": 110
+      },
+      {
+        "class": "Car",
+        "top": 293,
+        "left": 1481,
+        "height": 78,
+        "width": 91
+      },
+      {
+        "class": "Car",
+        "top": 211,
+        "left": 1806,
+        "height": 85,
+        "width": 94
+      }
+    ]
+  },
+  {
+    "frame_id": 105,
+    "image_name": "frame_20190906150731_x_0000620.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707561094002,
+    "longitude": 10.188418832202483,
+    "altitude_m": 26.84,
+    "linear_vel": [
+      -0.0212,
+      -0.0084,
+      -0.0588
+    ],
+    "attitude_rad": [
+      0.0726,
+      -0.1376,
+      -2.9281
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 4
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 385,
+        "left": 277,
+        "height": 258,
+        "width": 139
+      },
+      {
+        "class": "Car",
+        "top": 696,
+        "left": 40,
+        "height": 102,
+        "width": 178
+      },
+      {
+        "class": "Car",
+        "top": 384,
+        "left": 101,
+        "height": 49,
+        "width": 89
+      },
+      {
+        "class": "Car",
+        "top": 285,
+        "left": 1636,
+        "height": 43,
+        "width": 67
+      },
+      {
+        "class": "Car",
+        "top": 322,
+        "left": 767,
+        "height": 49,
+        "width": 60
+      }
+    ]
+  },
+  {
+    "frame_id": 106,
+    "image_name": "frame_20190906150731_x_0000625.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707557159164,
+    "longitude": 10.188418217800109,
+    "altitude_m": 27.06,
+    "linear_vel": [
+      -0.0467,
+      0.0782,
+      0.0381
+    ],
+    "attitude_rad": [
+      0.1257,
+      -0.1042,
+      3.0295
+    ],
+    "object_counts": {
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 328,
+        "left": 720,
+        "height": 163,
+        "width": 70
+      }
+    ]
+  },
+  {
+    "frame_id": 107,
+    "image_name": "frame_20190906150731_x_0000630.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707525007071,
+    "longitude": 10.188418993837,
+    "altitude_m": 27.11,
+    "linear_vel": [
+      -0.0142,
+      -0.059,
+      0.0773
+    ],
+    "attitude_rad": [
+      0.1166,
+      -0.1168,
+      -3.038
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 307,
+        "left": 369,
+        "height": 189,
+        "width": 159
+      },
+      {
+        "class": "Car",
+        "top": 355,
+        "left": 680,
+        "height": 43,
+        "width": 94
+      },
+      {
+        "class": "Car",
+        "top": 540,
+        "left": 634,
+        "height": 59,
+        "width": 112
+      },
+      {
+        "class": "Car",
+        "top": 669,
+        "left": 235,
+        "height": 83,
+        "width": 138
+      }
+    ]
+  },
+  {
+    "frame_id": 108,
+    "image_name": "frame_20190906150731_x_0000635.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707516456365,
+    "longitude": 10.188418415425367,
+    "altitude_m": 26.95,
+    "linear_vel": [
+      -0.1184,
+      0.0368,
+      0.125
+    ],
+    "attitude_rad": [
+      0.1237,
+      -0.0654,
+      -3.0034
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 3
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 290,
+        "left": 336,
+        "height": 160,
+        "width": 163
+      },
+      {
+        "class": "Car",
+        "top": 591,
+        "left": 427,
+        "height": 75,
+        "width": 131
+      },
+      {
+        "class": "Car",
+        "top": 488,
+        "left": 816,
+        "height": 70,
+        "width": 104
+      },
+      {
+        "class": "Car",
+        "top": 363,
+        "left": 617,
+        "height": 50,
+        "width": 94
+      }
+    ]
+  },
+  {
+    "frame_id": 109,
+    "image_name": "frame_20190906150731_x_0000640.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.2070747348274,
+    "longitude": 10.188418449781569,
+    "altitude_m": 26.84,
+    "linear_vel": [
+      -0.0468,
+      -0.0363,
+      -0.0356
+    ],
+    "attitude_rad": [
+      0.0833,
+      -0.0842,
+      1.2429
+    ],
+    "object_counts": {
+      "Car": 5,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 461,
+        "left": 1280,
+        "height": 101,
+        "width": 125
+      },
+      {
+        "class": "Car",
+        "top": 301,
+        "left": 1083,
+        "height": 101,
+        "width": 145
+      },
+      {
+        "class": "Car",
+        "top": 513,
+        "left": 934,
+        "height": 94,
+        "width": 131
+      },
+      {
+        "class": "Car",
+        "top": 336,
+        "left": 864,
+        "height": 70,
+        "width": 115
+      },
+      {
+        "class": "Truck",
+        "top": 214,
+        "left": 681,
+        "height": 181,
+        "width": 114
+      },
+      {
+        "class": "Car",
+        "top": 350,
+        "left": 0,
+        "height": 121,
+        "width": 88
+      }
+    ]
+  },
+  {
+    "frame_id": 110,
+    "image_name": "frame_20190906150731_x_0000645.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707481125406,
+    "longitude": 10.188418334839414,
+    "altitude_m": 27.17,
+    "linear_vel": [
+      0.0742,
+      0.1887,
+      0.2338
+    ],
+    "attitude_rad": [
+      0.1708,
+      -0.1012,
+      2.8515
+    ],
+    "object_counts": {
+      "Car": 6,
+      "Truck": 1,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 479,
+        "left": 1366,
+        "height": 133,
+        "width": 160
+      },
+      {
+        "class": "Truck",
+        "top": 198,
+        "left": 971,
+        "height": 149,
+        "width": 95
+      },
+      {
+        "class": "Car",
+        "top": 303,
+        "left": 1088,
+        "height": 114,
+        "width": 85
+      },
+      {
+        "class": "Car",
+        "top": 349,
+        "left": 1294,
+        "height": 50,
+        "width": 119
+      },
+      {
+        "class": "Van",
+        "top": 358,
+        "left": 203,
+        "height": 100,
+        "width": 114
+      },
+      {
+        "class": "Car",
+        "top": 319,
+        "left": 177,
+        "height": 45,
+        "width": 94
+      },
+      {
+        "class": "Car",
+        "top": 362,
+        "left": 17,
+        "height": 47,
+        "width": 93
+      },
+      {
+        "class": "Car",
+        "top": 311,
+        "left": 19,
+        "height": 57,
+        "width": 94
+      }
+    ]
+  },
+  {
+    "frame_id": 111,
+    "image_name": "frame_20190906150731_x_0000650.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707538256225,
+    "longitude": 10.188420089904685,
+    "altitude_m": 26.92,
+    "linear_vel": [
+      -0.0614,
+      0.0262,
+      0.1824
+    ],
+    "attitude_rad": [
+      0.2177,
+      -0.0358,
+      2.4856
+    ],
+    "object_counts": {
+      "Car": 7
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 368,
+        "left": 1554,
+        "height": 91,
+        "width": 112
+      },
+      {
+        "class": "Car",
+        "top": 331,
+        "left": 1313,
+        "height": 68,
+        "width": 96
+      },
+      {
+        "class": "Car",
+        "top": 247,
+        "left": 436,
+        "height": 39,
+        "width": 74
+      },
+      {
+        "class": "Car",
+        "top": 214,
+        "left": 300,
+        "height": 107,
+        "width": 94
+      },
+      {
+        "class": "Car",
+        "top": 294,
+        "left": 497,
+        "height": 73,
+        "width": 76
+      },
+      {
+        "class": "Car",
+        "top": 359,
+        "left": 620,
+        "height": 90,
+        "width": 134
+      },
+      {
+        "class": "Car",
+        "top": 234,
+        "left": 5,
+        "height": 44,
+        "width": 86
+      }
+    ]
+  },
+  {
+    "frame_id": 112,
+    "image_name": "frame_20190906150731_x_0000655.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207074623759915,
+    "longitude": 10.188420658200668,
+    "altitude_m": 26.64,
+    "linear_vel": [
+      -0.0448,
+      0.0213,
+      -0.0717
+    ],
+    "attitude_rad": [
+      0.259,
+      0.0087,
+      2.4641
+    ],
+    "object_counts": {
+      "Truck": 1,
+      "Car": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 181,
+        "left": 1283,
+        "height": 121,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 346,
+        "left": 1413,
+        "height": 59,
+        "width": 77
+      }
+    ]
+  },
+  {
+    "frame_id": 113,
+    "image_name": "frame_20190906150731_x_0000660.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207074172846994,
+    "longitude": 10.188421170552171,
+    "altitude_m": 26.9,
+    "linear_vel": [
+      0.0264,
+      -0.069,
+      -0.2069
+    ],
+    "attitude_rad": [
+      0.2366,
+      -0.0094,
+      2.4208
+    ],
+    "object_counts": {
+      "Car": 11,
+      "Bus": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 745,
+        "left": 663,
+        "height": 138,
+        "width": 174
+      },
+      {
+        "class": "Car",
+        "top": 445,
+        "left": 858,
+        "height": 96,
+        "width": 117
+      },
+      {
+        "class": "Car",
+        "top": 373,
+        "left": 756,
+        "height": 63,
+        "width": 84
+      },
+      {
+        "class": "Car",
+        "top": 328,
+        "left": 1485,
+        "height": 87,
+        "width": 99
+      },
+      {
+        "class": "Bus",
+        "top": 163,
+        "left": 1443,
+        "height": 123,
+        "width": 141
+      },
+      {
+        "class": "Car",
+        "top": 262,
+        "left": 417,
+        "height": 36,
+        "width": 78
+      },
+      {
+        "class": "Car",
+        "top": 223,
+        "left": 378,
+        "height": 36,
+        "width": 81
+      },
+      {
+        "class": "Car",
+        "top": 211,
+        "left": 255,
+        "height": 45,
+        "width": 60
+      },
+      {
+        "class": "Car",
+        "top": 214,
+        "left": 159,
+        "height": 54,
+        "width": 69
+      },
+      {
+        "class": "Car",
+        "top": 109,
+        "left": 498,
+        "height": 51,
+        "width": 57
+      },
+      {
+        "class": "Car",
+        "top": 97,
+        "left": 456,
+        "height": 51,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 73,
+        "left": 375,
+        "height": 75,
+        "width": 60
+      },
+      {
+        "class": "Truck",
+        "top": 139,
+        "left": 30,
+        "height": 102,
+        "width": 117
+      }
+    ]
+  },
+  {
+    "frame_id": 114,
+    "image_name": "frame_20190906150731_x_0000665.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707330428683,
+    "longitude": 10.188418509642778,
+    "altitude_m": 26.77,
+    "linear_vel": [
+      -0.0892,
+      -0.0396,
+      -0.2129
+    ],
+    "attitude_rad": [
+      0.1876,
+      0.0372,
+      1.9007
+    ],
+    "object_counts": {
+      "Van": 1,
+      "Car": 16,
+      "Truck": 2
+    },
+    "bboxes": [
+      {
+        "class": "Van",
+        "top": 594,
+        "left": 1536,
+        "height": 127,
+        "width": 169
+      },
+      {
+        "class": "Car",
+        "top": 463,
+        "left": 1369,
+        "height": 91,
+        "width": 101
+      },
+      {
+        "class": "Car",
+        "top": 726,
+        "left": 1277,
+        "height": 120,
+        "width": 179
+      },
+      {
+        "class": "Car",
+        "top": 265,
+        "left": 1112,
+        "height": 63,
+        "width": 73
+      },
+      {
+        "class": "Car",
+        "top": 204,
+        "left": 920,
+        "height": 33,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 192,
+        "left": 943,
+        "height": 21,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 168,
+        "left": 835,
+        "height": 38,
+        "width": 45
+      },
+      {
+        "class": "Truck",
+        "top": 114,
+        "left": 687,
+        "height": 66,
+        "width": 98
+      },
+      {
+        "class": "Car",
+        "top": 136,
+        "left": 644,
+        "height": 32,
+        "width": 43
+      },
+      {
+        "class": "Car",
+        "top": 564,
+        "left": 548,
+        "height": 61,
+        "width": 75
+      },
+      {
+        "class": "Car",
+        "top": 481,
+        "left": 477,
+        "height": 45,
+        "width": 50
+      },
+      {
+        "class": "Car",
+        "top": 474,
+        "left": 529,
+        "height": 45,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 448,
+        "left": 630,
+        "height": 48,
+        "width": 45
+      },
+      {
+        "class": "Car",
+        "top": 446,
+        "left": 684,
+        "height": 33,
+        "width": 59
+      },
+      {
+        "class": "Car",
+        "top": 248,
+        "left": 63,
+        "height": 31,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 114,
+        "left": 1136,
+        "height": 38,
+        "width": 49
+      },
+      {
+        "class": "Truck",
+        "top": 345,
+        "left": 0,
+        "height": 136,
+        "width": 129
+      },
+      {
+        "class": "Car",
+        "top": 100,
+        "left": 1098,
+        "height": 26,
+        "width": 38
+      },
+      {
+        "class": "Car",
+        "top": 88,
+        "left": 1061,
+        "height": 29,
+        "width": 37
+      }
+    ]
+  },
+  {
+    "frame_id": 115,
+    "image_name": "frame_20190906150731_x_0000670.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707256569345,
+    "longitude": 10.18841805215634,
+    "altitude_m": 27.17,
+    "linear_vel": [
+      -0.0199,
+      0.1612,
+      0.0085
+    ],
+    "attitude_rad": [
+      0.1623,
+      0.1307,
+      1.5308
+    ],
+    "object_counts": {
+      "Truck": 2,
+      "Car": 12
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 296,
+        "left": 428,
+        "height": 70,
+        "width": 117
+      },
+      {
+        "class": "Car",
+        "top": 844,
+        "left": 1670,
+        "height": 106,
+        "width": 205
+      },
+      {
+        "class": "Car",
+        "top": 324,
+        "left": 1543,
+        "height": 75,
+        "width": 73
+      },
+      {
+        "class": "Car",
+        "top": 230,
+        "left": 1345,
+        "height": 44,
+        "width": 50
+      },
+      {
+        "class": "Car",
+        "top": 178,
+        "left": 1204,
+        "height": 19,
+        "width": 40
+      },
+      {
+        "class": "Car",
+        "top": 152,
+        "left": 1120,
+        "height": 24,
+        "width": 37
+      },
+      {
+        "class": "Car",
+        "top": 143,
+        "left": 1065,
+        "height": 44,
+        "width": 36
+      },
+      {
+        "class": "Truck",
+        "top": 96,
+        "left": 992,
+        "height": 51,
+        "width": 78
+      },
+      {
+        "class": "Car",
+        "top": 437,
+        "left": 809,
+        "height": 54,
+        "width": 47
+      },
+      {
+        "class": "Car",
+        "top": 430,
+        "left": 856,
+        "height": 54,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 437,
+        "left": 945,
+        "height": 49,
+        "width": 102
+      },
+      {
+        "class": "Car",
+        "top": 136,
+        "left": 1522,
+        "height": 21,
+        "width": 56
+      },
+      {
+        "class": "Car",
+        "top": 119,
+        "left": 1475,
+        "height": 14,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 524,
+        "left": 847,
+        "height": 70,
+        "width": 65
+      }
+    ]
+  },
+  {
+    "frame_id": 116,
+    "image_name": "frame_20190906150731_x_0000676.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707188754582,
+    "longitude": 10.188420103113629,
+    "altitude_m": 27.25,
+    "linear_vel": [
+      0.0085,
+      0.0342,
+      0.1976
+    ],
+    "attitude_rad": [
+      0.1182,
+      0.159,
+      1.3446
+    ],
+    "object_counts": {
+      "Car": 24,
+      "Van": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 183,
+        "left": 385,
+        "height": 23,
+        "width": 54
+      },
+      {
+        "class": "Car",
+        "top": 167,
+        "left": 400,
+        "height": 8,
+        "width": 48
+      },
+      {
+        "class": "Car",
+        "top": 149,
+        "left": 434,
+        "height": 15,
+        "width": 44
+      },
+      {
+        "class": "Car",
+        "top": 127,
+        "left": 456,
+        "height": 17,
+        "width": 43
+      },
+      {
+        "class": "Van",
+        "top": 79,
+        "left": 478,
+        "height": 17,
+        "width": 22
+      },
+      {
+        "class": "Car",
+        "top": 204,
+        "left": 531,
+        "height": 23,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 194,
+        "left": 578,
+        "height": 32,
+        "width": 32
+      },
+      {
+        "class": "Car",
+        "top": 197,
+        "left": 630,
+        "height": 23,
+        "width": 30
+      },
+      {
+        "class": "Car",
+        "top": 193,
+        "left": 714,
+        "height": 13,
+        "width": 26
+      },
+      {
+        "class": "Car",
+        "top": 189,
+        "left": 740,
+        "height": 22,
+        "width": 23
+      },
+      {
+        "class": "Car",
+        "top": 172,
+        "left": 775,
+        "height": 18,
+        "width": 17
+      },
+      {
+        "class": "Car",
+        "top": 174,
+        "left": 745,
+        "height": 17,
+        "width": 21
+      },
+      {
+        "class": "Car",
+        "top": 172,
+        "left": 711,
+        "height": 22,
+        "width": 32
+      },
+      {
+        "class": "Car",
+        "top": 179,
+        "left": 495,
+        "height": 19,
+        "width": 56
+      },
+      {
+        "class": "Car",
+        "top": 162,
+        "left": 504,
+        "height": 20,
+        "width": 52
+      },
+      {
+        "class": "Car",
+        "top": 144,
+        "left": 517,
+        "height": 28,
+        "width": 42
+      },
+      {
+        "class": "Car",
+        "top": 129,
+        "left": 540,
+        "height": 20,
+        "width": 29
+      },
+      {
+        "class": "Car",
+        "top": 114,
+        "left": 580,
+        "height": 10,
+        "width": 24
+      },
+      {
+        "class": "Car",
+        "top": 103,
+        "left": 594,
+        "height": 11,
+        "width": 21
+      },
+      {
+        "class": "Car",
+        "top": 421,
+        "left": 979,
+        "height": 57,
+        "width": 53
+      },
+      {
+        "class": "Car",
+        "top": 425,
+        "left": 1041,
+        "height": 49,
+        "width": 37
+      },
+      {
+        "class": "Car",
+        "top": 434,
+        "left": 1121,
+        "height": 43,
+        "width": 48
+      },
+      {
+        "class": "Car",
+        "top": 429,
+        "left": 1166,
+        "height": 46,
+        "width": 58
+      },
+      {
+        "class": "Car",
+        "top": 513,
+        "left": 1313,
+        "height": 82,
+        "width": 82
+      },
+      {
+        "class": "Car",
+        "top": 517,
+        "left": 1024,
+        "height": 78,
+        "width": 69
+      }
+    ]
+  },
+  {
+    "frame_id": 117,
+    "image_name": "frame_20190906150731_x_0000681.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707161243641,
+    "longitude": 10.188421865818066,
+    "altitude_m": 26.96,
+    "linear_vel": [
+      0.0706,
+      0.0379,
+      0.0389
+    ],
+    "attitude_rad": [
+      0.0797,
+      0.2114,
+      1.1388
+    ],
+    "object_counts": {
+      "Car": 1,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 539,
+        "left": 1305,
+        "height": 77,
+        "width": 44
+      },
+      {
+        "class": "Truck",
+        "top": 269,
+        "left": 932,
+        "height": 59,
+        "width": 110
+      }
+    ]
+  },
+  {
+    "frame_id": 118,
+    "image_name": "frame_20190906150731_x_0000686.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.207071321983456,
+    "longitude": 10.188423165598904,
+    "altitude_m": 26.88,
+    "linear_vel": [
+      0.0503,
+      0.0331,
+      0.0104
+    ],
+    "attitude_rad": [
+      0.0334,
+      0.2187,
+      0.7407
+    ],
+    "object_counts": {
+      "Car": 5,
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Car",
+        "top": 543,
+        "left": 1716,
+        "height": 213,
+        "width": 196
+      },
+      {
+        "class": "Truck",
+        "top": 262,
+        "left": 1344,
+        "height": 129,
+        "width": 155
+      },
+      {
+        "class": "Car",
+        "top": 101,
+        "left": 1172,
+        "height": 157,
+        "width": 416
+      },
+      {
+        "class": "Car",
+        "top": 55,
+        "left": 1802,
+        "height": 83,
+        "width": 91
+      },
+      {
+        "class": "Car",
+        "top": 110,
+        "left": 111,
+        "height": 131,
+        "width": 490
+      },
+      {
+        "class": "Car",
+        "top": 230,
+        "left": 686,
+        "height": 72,
+        "width": 246
+      }
+    ]
+  },
+  {
+    "frame_id": 119,
+    "image_name": "frame_20190906150731_x_0000691.jpg",
+    "timestamp": "2019-09-06T15:07:31",
+    "clock_hhmm": "15:07:31",
+    "image_width": 1920,
+    "image_height": 1080,
+    "platform": "Parrot Bebop 2",
+    "latitude": 56.20707086325325,
+    "longitude": 10.188424445629552,
+    "altitude_m": 27.0,
+    "linear_vel": [
+      -0.0091,
+      0.0341,
+      0.0441
+    ],
+    "attitude_rad": [
+      -0.064,
+      0.2233,
+      0.6314
+    ],
+    "object_counts": {
+      "Truck": 1
+    },
+    "bboxes": [
+      {
+        "class": "Truck",
+        "top": 283,
+        "left": 1468,
+        "height": 69,
+        "width": 254
+      }
+    ]
+  }
+]
