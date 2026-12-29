@@ -34,61 +34,124 @@ SEV_COLORS = {
     "Warning": "#2563eb",
 }
 
-MERMAID_DIAGRAM = """flowchart TB
-    subgraph S1["Pipeline 1: Autonomous Monitoring Graph"]
-        A["Input Frame and Telemetry"] --> B["Gate Agent (Safety-Aware Bypass)"]
-        B -->|"Skip routine dup"| C["Index-Only Node (SQLite)"]
-        B -->|"Analyze or after-hours Human"| D["Vision-Context Agent"]
-        D --> E["Memory and Cross-Frame Agent"]
-        E --> F["Rule and Alert Agent (R1-R5)"]
-        F --> G["SQLite Store (frames and alerts)"]
-    end
+MERMAID_DIAGRAM = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="100%" style="max-width:980px;height:auto;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:block;margin:0 auto;">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+  </defs>
 
-    subgraph S2["Pipeline 2: Analyst Q and A Graph"]
-        Q["User Question"] --> R["Supervisor Router Agent"]
-        R -->|"Intent and entities"| T["SQL Tool Executor"]
-        T -->|"Alerts or summary"| U["Alert Triage Agent"]
-        T -->|"Object or telemetry"| S["Synthesizer Agent (Gemini or Fallback)"]
-        U --> S
-        S --> V["Grounded Answer and Trace"]
-    end
+  <!-- Background containers -->
+  <rect x="14" y="14" width="468" height="512" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="34" y="42" font-size="14" font-weight="700" fill="#0f172a">Pipeline 1: Autonomous Monitoring Graph</text>
+  <text x="34" y="59" font-size="11" fill="#64748b">agents/monitoring_graph.py · live sidebar event tester</text>
 
-    G -.->|"Read-only SQL tools"| T
-"""
+  <rect x="502" y="14" width="464" height="512" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="522" y="42" font-size="14" font-weight="700" fill="#0f172a">Pipeline 2: Analyst Q&amp;A Graph</text>
+  <text x="522" y="59" font-size="11" fill="#64748b">agents/analyst_graph.py · Tab 5 interactive query</text>
+
+  <!-- Pipeline 1 Nodes -->
+  <rect x="128" y="80" width="240" height="44" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="248" y="100" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">Input Frame + Telemetry</text>
+  <text x="248" y="115" text-anchor="middle" font-size="10" fill="#64748b">AU-AIR / Synthetic event</text>
+
+  <line x1="248" y1="124" x2="248" y2="148" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="113" y="150" width="270" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="248" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Gate Agent</text>
+  <text x="248" y="188" text-anchor="middle" font-size="10" fill="#1d4ed8">Safety-Aware After-Hours Human Bypass</text>
+
+  <!-- Branch Left: Index-Only -->
+  <path d="M 180 200 L 180 220 L 116 220 L 116 244" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <text x="116" y="215" text-anchor="middle" font-size="9.5" fill="#475569">Skip dup</text>
+  <rect x="34" y="246" width="164" height="54" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+  <text x="116" y="269" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Index-Only Node</text>
+  <text x="116" y="285" text-anchor="middle" font-size="9.5" fill="#64748b">Lightweight SQLite log</text>
+
+  <!-- Branch Right: Full Analysis -->
+  <path d="M 316 200 L 316 220 L 340 220 L 340 244" fill="none" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="364" y="215" text-anchor="middle" font-size="9.5" fill="#0f766e">Analyze / Bypass</text>
+  <rect x="228" y="246" width="224" height="50" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="340" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#065f46">Vision-Context Agent</text>
+  <text x="340" y="284" text-anchor="middle" font-size="10" fill="#047857">Objects + Zone + Altitude fusion</text>
+
+  <line x1="340" y1="296" x2="340" y2="320" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="228" y="322" width="224" height="50" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="340" y="344" text-anchor="middle" font-size="12" font-weight="600" fill="#854d0e">Memory &amp; Cross-Frame Agent</text>
+  <text x="340" y="360" text-anchor="middle" font-size="10" fill="#a16207">Dwell &gt;= 30s + 24h Repeat Sig</text>
+
+  <line x1="340" y1="372" x2="340" y2="396" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="228" y="398" width="224" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="340" y="420" text-anchor="middle" font-size="12" font-weight="600" fill="#991b1b">Rule &amp; Alert Agent (R1-R5)</text>
+  <text x="340" y="436" text-anchor="middle" font-size="10" fill="#b91c1c">Cooldown dedup (37.5% spam cut)</text>
+
+  <!-- Both join SQLite -->
+  <path d="M 116 300 L 116 490 L 154 490" fill="none" stroke="#64748b" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="340" y1="448" x2="340" y2="466" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="156" y="468" width="286" height="44" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="299" y="488" text-anchor="middle" font-size="12" font-weight="700" fill="#f8fafc">SQLite Store (security_index.db)</text>
+  <text x="299" y="503" text-anchor="middle" font-size="10" fill="#cbd5e1">frames + alerts tables</text>
+
+  <!-- Cross-graph read-only dashed connector -->
+  <path d="M 442 490 L 492 490 L 492 272 L 606 272" fill="none" stroke="#2563eb" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrBlue)"/>
+  <rect x="448" y="370" width="88" height="28" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1"/>
+  <text x="492" y="382" text-anchor="middle" font-size="9" font-weight="600" fill="#1e40af">Read-only</text>
+  <text x="492" y="393" text-anchor="middle" font-size="9" font-weight="600" fill="#1e40af">SQL tools</text>
+
+  <!-- Pipeline 2 Nodes -->
+  <rect x="614" y="80" width="240" height="44" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+  <text x="734" y="100" text-anchor="middle" font-size="12" font-weight="600" fill="#0f172a">User Question</text>
+  <text x="734" y="115" text-anchor="middle" font-size="10" fill="#64748b">Objects, alerts, time, altitude</text>
+
+  <line x1="734" y1="124" x2="734" y2="148" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="608" y="150" width="252" height="50" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="734" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">Supervisor / Router Agent</text>
+  <text x="734" y="188" text-anchor="middle" font-size="10" fill="#1d4ed8">Intent + Object &amp; Zone extraction</text>
+
+  <line x1="734" y1="200" x2="734" y2="244" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="608" y="246" width="252" height="52" rx="8" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="734" y="269" text-anchor="middle" font-size="12" font-weight="700" fill="#0c4a6e">SQL Tool Executor</text>
+  <text x="734" y="285" text-anchor="middle" font-size="10" fill="#0369a1">query_frames · get_alerts · stats</text>
+
+  <!-- Conditional split -->
+  <path d="M 672 298 L 672 316 L 626 316 L 626 336" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <text x="615" y="313" text-anchor="middle" font-size="9.5" fill="#991b1b">Alerts / Summary</text>
+  <rect x="528" y="338" width="196" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="626" y="360" text-anchor="middle" font-size="11.5" font-weight="600" fill="#991b1b">Alert Triage Agent</text>
+  <text x="626" y="376" text-anchor="middle" font-size="9.5" fill="#b91c1c">Rank Critical → Warning</text>
+
+  <path d="M 796 298 L 796 316 L 850 316 L 850 408" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="858" y="313" text-anchor="middle" font-size="9.5" fill="#0f766e">Direct lookup</text>
+
+  <path d="M 626 388 L 626 408 L 700 408 L 700 408" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <path d="M 626 408 L 850 408" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <line x1="734" y1="408" x2="734" y2="418" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="586" y="420" width="296" height="50" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.7"/>
+  <text x="734" y="442" text-anchor="middle" font-size="12" font-weight="700" fill="#065f46">Synthesizer Agent</text>
+  <text x="734" y="458" text-anchor="middle" font-size="10" fill="#047857">Gemini 2.5 Flash OR Grounded Fallback</text>
+
+  <line x1="734" y1="470" x2="734" y2="482" stroke="#334155" stroke-width="1.6" marker-end="url(#arr)"/>
+
+  <rect x="614" y="484" width="240" height="30" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="734" y="503" text-anchor="middle" font-size="11.5" font-weight="600" fill="#f8fafc">Grounded Answer + Live Trace</text>
+</svg>"""
 
 
 def render_mermaid(code: str, height: int = 580) -> None:
-    safe_json = json.dumps(code.strip())
-    html = f"""
-    <!doctype html>
-    <html>
-    <head>
-      <meta charset="utf-8" />
-      <style>
-        body {{ margin: 0; padding: 8px; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; }}
-        .wrap {{ border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; background: #f8fafc; overflow-x: auto; text-align: center; }}
-      </style>
-    </head>
-    <body>
-      <div id="diagram" class="wrap">Rendering LangGraph architecture...</div>
-      <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
-      <script>
-        (async () => {{
-          const container = document.getElementById("diagram");
-          try {{
-            mermaid.initialize({{ startOnLoad: false, theme: "default", securityLevel: "loose" }});
-            const def = {safe_json};
-            const {{ svg }} = await mermaid.render("flytbaseArch", def);
-            container.innerHTML = svg;
-          }} catch (e) {{
-            container.innerHTML = "<pre style='text-align:left;color:#991b1b;font-size:12px;'>" + String(e) + "</pre>";
-          }}
-        }})();
-      </script>
-    </body>
-    </html>
-    """
-    components.html(html, height=height, scrolling=True)
+    """Render crisp self-contained SVG architecture diagram (zero CDN/Mermaid tab bugs)."""
+    st.markdown(
+        f'<div style="background:#ffffff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin:8px 0 16px 0;">{code}</div>',
+        unsafe_allow_html=True,
+    )
 
 
 @st.cache_data
