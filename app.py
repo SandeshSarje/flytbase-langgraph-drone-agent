@@ -34,49 +34,57 @@ SEV_COLORS = {
     "Warning": "#2563eb",
 }
 
-MERMAID_DIAGRAM = """
-flowchart TB
-    subgraph S1["Pipeline 1: Autonomous Monitoring Graph (Ingestion & Alerting)"]
-        A["Input Frame + Telemetry"] --> B["Gate Agent (Safety-Aware Bypass)"]
+MERMAID_DIAGRAM = """flowchart TB
+    subgraph S1["Pipeline 1: Autonomous Monitoring Graph"]
+        A["Input Frame and Telemetry"] --> B["Gate Agent (Safety-Aware Bypass)"]
         B -->|"Skip routine dup"| C["Index-Only Node (SQLite)"]
-        B -->|"Analyze / After-hours Human"| D["Vision-Context Agent (Objects + Zone)"]
-        D --> E["Memory & Cross-Frame Agent (Dwell + Repeat Sig)"]
-        E --> F["Rule & Alert Agent (R1-R5 + Cooldown)"]
-        F --> G["SQLite Store (frames + alerts)"]
+        B -->|"Analyze or after-hours Human"| D["Vision-Context Agent"]
+        D --> E["Memory and Cross-Frame Agent"]
+        E --> F["Rule and Alert Agent (R1-R5)"]
+        F --> G["SQLite Store (frames and alerts)"]
     end
 
-    subgraph S2["Pipeline 2: Analyst Q&A Graph (Interactive Investigation)"]
-        Q["User Question"] --> R["Supervisor / Router Agent"]
-        R -->|"frames / telemetry / alerts"| T["SQL Tool Executor Node"]
-        T -->|"alerts or summary"| U["Alert Triage Agent (Severity + Actions)"]
-        T -->|"object / telemetry lookup"| S["Synthesizer Agent (Gemini 2.5 Flash / Fallback)"]
+    subgraph S2["Pipeline 2: Analyst Q and A Graph"]
+        Q["User Question"] --> R["Supervisor Router Agent"]
+        R -->|"Intent and entities"| T["SQL Tool Executor"]
+        T -->|"Alerts or summary"| U["Alert Triage Agent"]
+        T -->|"Object or telemetry"| S["Synthesizer Agent (Gemini or Fallback)"]
         U --> S
-        S --> V["Grounded Answer + Live Execution Trace"]
+        S --> V["Grounded Answer and Trace"]
     end
 
-    G -.->|"Read-only SQLite tools"| T
+    G -.->|"Read-only SQL tools"| T
 """
 
 
-def render_mermaid(code: str, height: int = 560) -> None:
+def render_mermaid(code: str, height: int = 580) -> None:
+    safe_json = json.dumps(code.strip())
     html = f"""
     <!doctype html>
     <html>
     <head>
       <meta charset="utf-8" />
       <style>
-        body {{ margin: 0; padding: 12px; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; }}
-        .wrap {{ border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; background: #f8fafc; overflow-x: auto; }}
+        body {{ margin: 0; padding: 8px; background: #ffffff; font-family: system-ui, -apple-system, sans-serif; }}
+        .wrap {{ border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; background: #f8fafc; overflow-x: auto; text-align: center; }}
       </style>
-      <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
-      <script>
-        mermaid.initialize({{ startOnLoad: true, theme: 'default', flowchart: {{ curve: 'basis' }} }});
-      </script>
     </head>
     <body>
-      <div class="wrap">
-        <pre class="mermaid">{code}</pre>
-      </div>
+      <div id="diagram" class="wrap">Rendering LangGraph architecture...</div>
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+      <script>
+        (async () => {{
+          const container = document.getElementById("diagram");
+          try {{
+            mermaid.initialize({{ startOnLoad: false, theme: "default", securityLevel: "loose" }});
+            const def = {safe_json};
+            const {{ svg }} = await mermaid.render("flytbaseArch", def);
+            container.innerHTML = svg;
+          }} catch (e) {{
+            container.innerHTML = "<pre style='text-align:left;color:#991b1b;font-size:12px;'>" + String(e) + "</pre>";
+          }}
+        }})();
+      </script>
     </body>
     </html>
     """
